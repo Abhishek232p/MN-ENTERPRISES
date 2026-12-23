@@ -1,0 +1,3112 @@
+[
+  {
+    "id": "MNE-01",
+    "number": 1,
+    "name": "Angular Contact Bearings",
+    "slug": "angular-contact-bearings",
+    "category": "Bearings",
+    "categoryKey": "Bearings & Power Transmission",
+    "description": "Angular-contact ball bearing for combined radial and axial load support, commonly selected where axial load capacity and speed are important.",
+    "selection": [
+      "Bearing number / designation",
+      "Bore × OD × width (mm)",
+      "Clearance / seals / material",
+      "Speed & load / application"
+    ],
+    "aliases": [
+      "angular contact bearing",
+      "7200 bearing",
+      "spindle bearing"
+    ],
+    "images": [
+      "assets/photos/01-angular-contact-bearings-01.webp",
+      "assets/photos/01-angular-contact-bearings-02.webp",
+      "assets/photos/01-angular-contact-bearings-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/01_angular-contact-bearings_01.jpg",
+      "assets/originals/01_angular-contact-bearings_02.jpg",
+      "assets/originals/01_angular-contact-bearings_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": "Angle and raceway geometry cannot be confirmed from exterior photo alone.",
+    "references": [
+      {
+        "title": "SKF — rolling bearing selection",
+        "url": "https://www.skf.com/uk/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process"
+      },
+      {
+        "title": "NSK — bearing types",
+        "url": "https://www.nskeurope.com/eu-en/tools-resources/training/whats-a-bearing/types/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-02",
+    "number": 2,
+    "name": "Ball Bearings",
+    "slug": "ball-bearings",
+    "category": "Bearings",
+    "categoryKey": "Bearings & Power Transmission",
+    "description": "Ball bearing family for low-friction rotary support across motors, machinery, pumps and general industrial equipment.",
+    "selection": [
+      "Bearing number / designation",
+      "Bore × OD × width (mm)",
+      "Clearance / seals / material",
+      "Speed & load / application"
+    ],
+    "aliases": [
+      "ball bearing",
+      "deep groove bearing"
+    ],
+    "images": [
+      "assets/photos/02-ball-bearings-01.webp",
+      "assets/photos/02-ball-bearings-02.webp",
+      "assets/photos/02-ball-bearings-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/02_ball-bearings_01.jpg",
+      "assets/originals/02_ball-bearings_02.jpg",
+      "assets/originals/02_ball-bearings_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "SKF — rolling bearing selection",
+        "url": "https://www.skf.com/uk/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process"
+      },
+      {
+        "title": "NSK — bearing types",
+        "url": "https://www.nskeurope.com/eu-en/tools-resources/training/whats-a-bearing/types/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-03",
+    "number": 3,
+    "name": "Cylindrical Roller Bearings",
+    "slug": "cylindrical-roller-bearings",
+    "category": "Bearings",
+    "categoryKey": "Bearings & Power Transmission",
+    "description": "Cylindrical roller bearing with line-contact rollers for high radial-load capacity and high-speed industrial applications.",
+    "selection": [
+      "Bearing number / designation",
+      "Bore × OD × width (mm)",
+      "Clearance / seals / material",
+      "Speed & load / application"
+    ],
+    "aliases": [
+      "roller bearing",
+      "NU bearing"
+    ],
+    "images": [
+      "assets/photos/03-cylindrical-roller-bearings-01.webp",
+      "assets/photos/03-cylindrical-roller-bearings-02.webp",
+      "assets/photos/03-cylindrical-roller-bearings-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/03_cylindrical-roller-bearings_01.jpg",
+      "assets/originals/03_cylindrical-roller-bearings_02.jpg",
+      "assets/originals/03_cylindrical-roller-bearings_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "SKF — rolling bearing selection",
+        "url": "https://www.skf.com/uk/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process"
+      },
+      {
+        "title": "NSK — bearing types",
+        "url": "https://www.nskeurope.com/eu-en/tools-resources/training/whats-a-bearing/types/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-04",
+    "number": 4,
+    "name": "Linear Bearings",
+    "slug": "linear-bearings",
+    "category": "Bearings",
+    "categoryKey": "Bearings & Power Transmission",
+    "description": "Linear bearing for low-friction motion along a shaft or guide in automation and machine systems.",
+    "selection": [
+      "Bearing number / designation",
+      "Bore × OD × width (mm)",
+      "Clearance / seals / material",
+      "Speed & load / application"
+    ],
+    "aliases": [
+      "linear ball bush",
+      "linear bushing"
+    ],
+    "images": [
+      "assets/photos/04-linear-bearings-01.webp",
+      "assets/photos/04-linear-bearings-02.webp",
+      "assets/photos/04-linear-bearings-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/04_linear-bearings_01.jpg",
+      "assets/originals/04_linear-bearings_02.jpg",
+      "assets/originals/04_linear-bearings_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "SKF — rolling bearing selection",
+        "url": "https://www.skf.com/uk/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process"
+      },
+      {
+        "title": "NSK — bearing types",
+        "url": "https://www.nskeurope.com/eu-en/tools-resources/training/whats-a-bearing/types/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-05",
+    "number": 5,
+    "name": "Mounted Bearings",
+    "slug": "mounted-bearings",
+    "category": "Bearings",
+    "categoryKey": "Bearings & Power Transmission",
+    "description": "Bearing insert supplied in a mounting housing such as pillow block, flange or take-up unit.",
+    "selection": [
+      "Bearing number / designation",
+      "Bore × OD × width (mm)",
+      "Clearance / seals / material",
+      "Speed & load / application"
+    ],
+    "aliases": [
+      "pillow block",
+      "UC bearing",
+      "flange bearing"
+    ],
+    "images": [
+      "assets/photos/05-mounted-bearings-01.webp",
+      "assets/photos/05-mounted-bearings-02.webp",
+      "assets/photos/05-mounted-bearings-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/05_mounted-bearings_01.jpg",
+      "assets/originals/05_mounted-bearings_02.jpg",
+      "assets/originals/05_mounted-bearings_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "SKF — rolling bearing selection",
+        "url": "https://www.skf.com/uk/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process"
+      },
+      {
+        "title": "NSK — bearing types",
+        "url": "https://www.nskeurope.com/eu-en/tools-resources/training/whats-a-bearing/types/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-06",
+    "number": 6,
+    "name": "Needle Bearings",
+    "slug": "needle-bearings",
+    "category": "Bearings",
+    "categoryKey": "Bearings & Power Transmission",
+    "description": "Needle roller bearing using long, small-diameter rollers to achieve high radial capacity in compact spaces.",
+    "selection": [
+      "Bearing number / designation",
+      "Bore × OD × width (mm)",
+      "Clearance / seals / material",
+      "Speed & load / application"
+    ],
+    "aliases": [
+      "needle roller bearing"
+    ],
+    "images": [
+      "assets/photos/06-needle-bearings-01.webp",
+      "assets/photos/06-needle-bearings-02.webp",
+      "assets/photos/06-needle-bearings-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/06_needle-bearings_01.jpg",
+      "assets/originals/06_needle-bearings_02.jpg",
+      "assets/originals/06_needle-bearings_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "SKF — rolling bearing selection",
+        "url": "https://www.skf.com/uk/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process"
+      },
+      {
+        "title": "NSK — bearing types",
+        "url": "https://www.nskeurope.com/eu-en/tools-resources/training/whats-a-bearing/types/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-07",
+    "number": 7,
+    "name": "Precision Bearings",
+    "slug": "precision-bearings",
+    "category": "Bearings",
+    "categoryKey": "Bearings & Power Transmission",
+    "description": "High-accuracy bearing family used where runout, rigidity and speed control are critical.",
+    "selection": [
+      "Bearing number / designation",
+      "Bore × OD × width (mm)",
+      "Clearance / seals / material",
+      "Speed & load / application"
+    ],
+    "aliases": [
+      "precision spindle bearing"
+    ],
+    "images": [
+      "assets/photos/07-precision-bearings-01.webp",
+      "assets/photos/07-precision-bearings-02.webp",
+      "assets/photos/07-precision-bearings-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/07_precision-bearings_01.jpg",
+      "assets/originals/07_precision-bearings_02.jpg",
+      "assets/originals/07_precision-bearings_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "SKF — rolling bearing selection",
+        "url": "https://www.skf.com/uk/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process"
+      },
+      {
+        "title": "NSK — bearing types",
+        "url": "https://www.nskeurope.com/eu-en/tools-resources/training/whats-a-bearing/types/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-08",
+    "number": 8,
+    "name": "Roller Bearings",
+    "slug": "roller-bearings",
+    "category": "Bearings",
+    "categoryKey": "Bearings & Power Transmission",
+    "description": "Broad roller-bearing family including cylindrical, spherical and tapered configurations for higher load duty.",
+    "selection": [
+      "Bearing number / designation",
+      "Bore × OD × width (mm)",
+      "Clearance / seals / material",
+      "Speed & load / application"
+    ],
+    "aliases": [
+      "roller bearing"
+    ],
+    "images": [
+      "assets/photos/08-roller-bearings-01.webp",
+      "assets/photos/08-roller-bearings-02.webp",
+      "assets/photos/08-roller-bearings-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/08_roller-bearings_01.jpg",
+      "assets/originals/08_roller-bearings_02.jpg",
+      "assets/originals/08_roller-bearings_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "SKF — rolling bearing selection",
+        "url": "https://www.skf.com/uk/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process"
+      },
+      {
+        "title": "NSK — bearing types",
+        "url": "https://www.nskeurope.com/eu-en/tools-resources/training/whats-a-bearing/types/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-09",
+    "number": 9,
+    "name": "Spherical Bearings",
+    "slug": "spherical-bearings",
+    "category": "Bearings",
+    "categoryKey": "Bearings & Power Transmission",
+    "description": "Self-aligning double-row roller bearing designed to accommodate heavy loads and shaft/housing misalignment.",
+    "selection": [
+      "Bearing number / designation",
+      "Bore × OD × width (mm)",
+      "Clearance / seals / material",
+      "Speed & load / application"
+    ],
+    "aliases": [
+      "spherical roller bearing",
+      "self aligning"
+    ],
+    "images": [
+      "assets/photos/09-spherical-bearings-01.webp",
+      "assets/photos/09-spherical-bearings-02.webp",
+      "assets/photos/09-spherical-bearings-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/09_spherical-bearings_01.jpg",
+      "assets/originals/09_spherical-bearings_02.jpg",
+      "assets/originals/09_spherical-bearings_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": "Confirm spherical roller configuration against the model designation.",
+    "references": [
+      {
+        "title": "SKF — rolling bearing selection",
+        "url": "https://www.skf.com/uk/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process"
+      },
+      {
+        "title": "NSK — bearing types",
+        "url": "https://www.nskeurope.com/eu-en/tools-resources/training/whats-a-bearing/types/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-10",
+    "number": 10,
+    "name": "Tapered Roller Bearings",
+    "slug": "tapered-roller-bearings",
+    "category": "Bearings",
+    "categoryKey": "Bearings & Power Transmission",
+    "description": "Tapered roller bearing designed for combined radial and axial loads using tapered rolling elements and raceways.",
+    "selection": [
+      "Bearing number / designation",
+      "Bore × OD × width (mm)",
+      "Clearance / seals / material",
+      "Speed & load / application"
+    ],
+    "aliases": [
+      "taper roller bearing"
+    ],
+    "images": [
+      "assets/photos/10-tapered-roller-bearings-01.webp",
+      "assets/photos/10-tapered-roller-bearings-02.webp",
+      "assets/photos/10-tapered-roller-bearings-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/10_tapered-roller-bearings_01.jpg",
+      "assets/originals/10_tapered-roller-bearings_02.jpg",
+      "assets/originals/10_tapered-roller-bearings_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "SKF — rolling bearing selection",
+        "url": "https://www.skf.com/uk/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process"
+      },
+      {
+        "title": "NSK — bearing types",
+        "url": "https://www.nskeurope.com/eu-en/tools-resources/training/whats-a-bearing/types/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-11",
+    "number": 11,
+    "name": "Thrust Bearings",
+    "slug": "thrust-bearings",
+    "category": "Bearings",
+    "categoryKey": "Bearings & Power Transmission",
+    "description": "Bearing arrangement intended primarily to carry axial/thrust loads.",
+    "selection": [
+      "Bearing number / designation",
+      "Bore × OD × width (mm)",
+      "Clearance / seals / material",
+      "Speed & load / application"
+    ],
+    "aliases": [
+      "thrust ball bearing",
+      "axial bearing"
+    ],
+    "images": [
+      "assets/photos/11-thrust-bearings-01.webp",
+      "assets/photos/11-thrust-bearings-02.webp",
+      "assets/photos/11-thrust-bearings-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/11_thrust-bearings_01.jpg",
+      "assets/originals/11_thrust-bearings_02.jpg",
+      "assets/originals/11_thrust-bearings_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "SKF — rolling bearing selection",
+        "url": "https://www.skf.com/uk/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process"
+      },
+      {
+        "title": "NSK — bearing types",
+        "url": "https://www.nskeurope.com/eu-en/tools-resources/training/whats-a-bearing/types/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-12",
+    "number": 12,
+    "name": "Conveyor Chains & Sprockets",
+    "slug": "conveyor-chains-sprockets",
+    "category": "Bearings",
+    "categoryKey": "Bearings & Power Transmission",
+    "description": "Matched chain-and-sprocket drive components for industrial conveying or power transmission.",
+    "selection": [
+      "Bearing number / designation",
+      "Bore × OD × width (mm)",
+      "Clearance / seals / material",
+      "Speed & load / application"
+    ],
+    "aliases": [
+      "chain sprocket drive"
+    ],
+    "images": [
+      "assets/photos/12-conveyor-chains-sprockets-01.webp",
+      "assets/photos/12-conveyor-chains-sprockets-02.webp",
+      "assets/photos/12-conveyor-chains-sprockets-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/12_conveyor-chains-sprockets_01.jpg",
+      "assets/originals/12_conveyor-chains-sprockets_02.jpg",
+      "assets/originals/12_conveyor-chains-sprockets_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "SKF — rolling bearing selection",
+        "url": "https://www.skf.com/uk/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process"
+      },
+      {
+        "title": "NSK — bearing types",
+        "url": "https://www.nskeurope.com/eu-en/tools-resources/training/whats-a-bearing/types/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-13",
+    "number": 13,
+    "name": "Chain Pulley Blocks",
+    "slug": "chain-pulley-blocks",
+    "category": "Lifting & Rigging",
+    "categoryKey": "Lifting & Rigging",
+    "description": "Manual hand-chain hoist used to lift suspended loads vertically through a load chain and hook system.",
+    "selection": [
+      "WLL / lifting capacity",
+      "Required lift height",
+      "No. of chain falls / lifting location",
+      "Inspection / certification requirement"
+    ],
+    "aliases": [
+      "chain block",
+      "chain pulley block",
+      "manual hoist"
+    ],
+    "images": [
+      "assets/photos/13-chain-pulley-blocks-01.webp",
+      "assets/photos/13-chain-pulley-blocks-02.webp",
+      "assets/photos/13-chain-pulley-blocks-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/13_chain-pulley-blocks_01.jpg",
+      "assets/originals/13_chain-pulley-blocks_02.jpg",
+      "assets/originals/13_chain-pulley-blocks_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": "Confirm chain-fall count, hook latch and product family from supplier specifications.",
+    "references": [
+      {
+        "title": "KITO India — chain and lever hoist families",
+        "url": "https://kito.co.in/faq"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-14",
+    "number": 14,
+    "name": "Lever Hoists",
+    "slug": "lever-hoists",
+    "category": "Lifting & Rigging",
+    "categoryKey": "Lifting & Rigging",
+    "description": "Compact lever-operated chain hoist for lifting, pulling and positioning loads.",
+    "selection": [
+      "WLL / rated capacity",
+      "Chain length / hook configuration",
+      "Vertical lifting or horizontal pulling",
+      "Application / inspection requirements"
+    ],
+    "aliases": [
+      "lever block",
+      "ratchet hoist"
+    ],
+    "images": [
+      "assets/photos/14-lever-hoists-01.webp",
+      "assets/photos/14-lever-hoists-02.webp",
+      "assets/photos/14-lever-hoists-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/14_lever-hoists_01.jpg",
+      "assets/originals/14_lever-hoists_02.jpg",
+      "assets/originals/14_lever-hoists_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "KITO India — chain and lever hoist families",
+        "url": "https://kito.co.in/faq"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-15",
+    "number": 15,
+    "name": "Wire Ropes",
+    "slug": "wire-ropes",
+    "category": "Lifting & Rigging",
+    "categoryKey": "Lifting & Rigging",
+    "description": "Stranded steel wire rope used for lifting, hoisting, cranes, rigging and mechanical pulling applications.",
+    "selection": [
+      "Rope diameter (mm)",
+      "Construction / grade / core",
+      "Length / termination",
+      "WLL & application"
+    ],
+    "aliases": [
+      "steel wire rope",
+      "steel cable"
+    ],
+    "images": [
+      "assets/photos/15-wire-ropes-01.webp",
+      "assets/photos/15-wire-ropes-02.webp",
+      "assets/photos/15-wire-ropes-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/15_wire-ropes_01.jpg",
+      "assets/originals/15_wire-ropes_02.jpg",
+      "assets/originals/15_wire-ropes_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "KITO India — chain and lever hoist families",
+        "url": "https://kito.co.in/faq"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-16",
+    "number": 16,
+    "name": "Polyester Slings",
+    "slug": "polyester-slings",
+    "category": "Lifting & Rigging",
+    "categoryKey": "Lifting & Rigging",
+    "description": "Synthetic polyester lifting sling for controlled handling of loads with reduced surface marking compared with chain or wire rope.",
+    "selection": [
+      "Sling length / width / form",
+      "Working load limit (WLL)",
+      "End fittings / protection",
+      "Rigging application"
+    ],
+    "aliases": [
+      "web sling",
+      "polyester webbing sling"
+    ],
+    "images": [
+      "assets/photos/16-polyester-slings-01.webp",
+      "assets/photos/16-polyester-slings-02.webp",
+      "assets/photos/16-polyester-slings-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/16_polyester-slings_01.jpg",
+      "assets/originals/16_polyester-slings_02.jpg",
+      "assets/originals/16_polyester-slings_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "KITO India — chain and lever hoist families",
+        "url": "https://kito.co.in/faq"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-17",
+    "number": 17,
+    "name": "Shackles & Rigging Accessories",
+    "slug": "shackles-rigging-accessories",
+    "category": "Lifting & Rigging",
+    "categoryKey": "Lifting & Rigging",
+    "description": "Rigging connector family including bow/D shackles and associated lifting hardware.",
+    "selection": [
+      "Bow or D / pin type",
+      "Required WLL",
+      "Pin diameter / size",
+      "Applicable rigging standard"
+    ],
+    "aliases": [
+      "shackle",
+      "bow shackle",
+      "d shackle"
+    ],
+    "images": [
+      "assets/photos/17-shackles-rigging-accessories-01.webp",
+      "assets/photos/17-shackles-rigging-accessories-02.webp",
+      "assets/photos/17-shackles-rigging-accessories-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/17_shackles-rigging-accessories_01.jpg",
+      "assets/originals/17_shackles-rigging-accessories_02.jpg",
+      "assets/originals/17_shackles-rigging-accessories_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "KITO India — chain and lever hoist families",
+        "url": "https://kito.co.in/faq"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-18",
+    "number": 18,
+    "name": "Lifting Clamps & Hooks",
+    "slug": "lifting-clamps-hooks",
+    "category": "Lifting & Rigging",
+    "categoryKey": "Lifting & Rigging",
+    "description": "Clamp and hook products used to grip, attach and lift plates, sections or suspended loads.",
+    "selection": [
+      "Rated lifting / pulling capacity",
+      "Lift height / rope or chain length",
+      "Mounting / hook / trolley type",
+      "Required standard / application"
+    ],
+    "aliases": [
+      "plate lifting clamp",
+      "lifting hook"
+    ],
+    "images": [
+      "assets/photos/18-lifting-clamps-hooks-01.webp",
+      "assets/photos/18-lifting-clamps-hooks-02.webp",
+      "assets/photos/18-lifting-clamps-hooks-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/18_lifting-clamps-hooks_01.jpg",
+      "assets/originals/18_lifting-clamps-hooks_02.jpg",
+      "assets/originals/18_lifting-clamps-hooks_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "KITO India — chain and lever hoist families",
+        "url": "https://kito.co.in/faq"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-19",
+    "number": 19,
+    "name": "Winches & Trolleys",
+    "slug": "winches-trolleys",
+    "category": "Lifting & Rigging",
+    "categoryKey": "Lifting & Rigging",
+    "description": "Beam-travelling trolley and winch/hoist movement products for horizontal load travel and controlled lifting.",
+    "selection": [
+      "Rated lifting / pulling capacity",
+      "Lift height / rope or chain length",
+      "Mounting / hook / trolley type",
+      "Required standard / application"
+    ],
+    "aliases": [
+      "hand winch",
+      "beam trolley"
+    ],
+    "images": [
+      "assets/photos/19-winches-trolleys-01.webp",
+      "assets/photos/19-winches-trolleys-02.webp",
+      "assets/photos/19-winches-trolleys-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/19_winches-trolleys_01.jpg",
+      "assets/originals/19_winches-trolleys_02.jpg",
+      "assets/originals/19_winches-trolleys_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "KITO India — chain and lever hoist families",
+        "url": "https://kito.co.in/faq"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-20",
+    "number": 20,
+    "name": "Industrial Chains",
+    "slug": "industrial-chains",
+    "category": "Power Transmission",
+    "categoryKey": "Power Transmission",
+    "description": "Industrial roller/drive chain family used to transmit motion or convey loads through matched sprockets.",
+    "selection": [
+      "Pitch / profile / type",
+      "Bore or shaft diameter",
+      "Speed / power / torque",
+      "Material / machine application"
+    ],
+    "aliases": [
+      "transmission roller chain"
+    ],
+    "images": [
+      "assets/photos/20-industrial-chains-01.webp",
+      "assets/photos/20-industrial-chains-02.webp",
+      "assets/photos/20-industrial-chains-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/20_industrial-chains_01.jpg",
+      "assets/originals/20_industrial-chains_02.jpg",
+      "assets/originals/20_industrial-chains_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Gates — timing belts and pulleys",
+        "url": "https://cms.gates.com/~/media/Files/Gates/Industrial/Power%20Transmission/Catalogs/GatesMectrol_Belt_Pulley_Catalog.pdf"
+      },
+      {
+        "title": "SDP/SI — timing belt reference",
+        "url": "https://shop.sdp-si.com/products/synchronous-drive-belts-pulleys-cables/handbook-of-timing-belts-and-pulleys.html"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-21",
+    "number": 21,
+    "name": "Sprockets",
+    "slug": "sprockets",
+    "category": "Power Transmission",
+    "categoryKey": "Power Transmission",
+    "description": "Toothed wheel designed to mesh with roller or conveyor chain; pitch, teeth count, bore and hub style must match the drive.",
+    "selection": [
+      "Pitch / profile / type",
+      "Bore or shaft diameter",
+      "Speed / power / torque",
+      "Material / machine application"
+    ],
+    "aliases": [
+      "chain sprocket"
+    ],
+    "images": [
+      "assets/photos/21-sprockets-01.webp",
+      "assets/photos/21-sprockets-02.webp",
+      "assets/photos/21-sprockets-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/21_sprockets_01.jpg",
+      "assets/originals/21_sprockets_02.jpg",
+      "assets/originals/21_sprockets_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Gates — timing belts and pulleys",
+        "url": "https://cms.gates.com/~/media/Files/Gates/Industrial/Power%20Transmission/Catalogs/GatesMectrol_Belt_Pulley_Catalog.pdf"
+      },
+      {
+        "title": "SDP/SI — timing belt reference",
+        "url": "https://shop.sdp-si.com/products/synchronous-drive-belts-pulleys-cables/handbook-of-timing-belts-and-pulleys.html"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-22",
+    "number": 22,
+    "name": "V-Belts & Belts",
+    "slug": "v-belts-belts",
+    "category": "Power Transmission",
+    "categoryKey": "Power Transmission",
+    "description": "V-belt and general belt products for friction-based power transmission between pulleys.",
+    "selection": [
+      "Classic/wedge V-belt profile",
+      "Belt section & effective length",
+      "Pulley groove / quantity",
+      "Machine power / speed"
+    ],
+    "aliases": [
+      "v belt",
+      "fan belt",
+      "v belts"
+    ],
+    "images": [
+      "assets/photos/22-v-belts-belts-02.webp",
+      "assets/photos/22-v-belts-belts-01.webp",
+      "assets/photos/22-v-belts-belts-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/22_v-belts-belts_01.jpg",
+      "assets/originals/22_v-belts-belts_02.jpg",
+      "assets/originals/22_v-belts-belts_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": "Image may resemble a synchronous/toothed belt rather than a classical V-belt; confirm before advertising a specific belt. Primary view selected for clearer geometry; manufacturer/variant still unverified.",
+    "references": [
+      {
+        "title": "Gates — timing belts and pulleys",
+        "url": "https://cms.gates.com/~/media/Files/Gates/Industrial/Power%20Transmission/Catalogs/GatesMectrol_Belt_Pulley_Catalog.pdf"
+      },
+      {
+        "title": "SDP/SI — timing belt reference",
+        "url": "https://shop.sdp-si.com/products/synchronous-drive-belts-pulleys-cables/handbook-of-timing-belts-and-pulleys.html"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-23",
+    "number": 23,
+    "name": "Timing Belts & Pulleys",
+    "slug": "timing-belts-pulleys",
+    "category": "Power Transmission",
+    "categoryKey": "Power Transmission",
+    "description": "Synchronous toothed belt and pulley system used where positive, slip-free timing is required.",
+    "selection": [
+      "Tooth pitch and belt profile",
+      "Belt width & length",
+      "Pulley teeth / bore",
+      "Drive speed & application"
+    ],
+    "aliases": [
+      "timing belt",
+      "synchronous belt",
+      "timing pulleys"
+    ],
+    "images": [
+      "assets/photos/23-timing-belts-pulleys-01.webp",
+      "assets/photos/23-timing-belts-pulleys-02.webp",
+      "assets/photos/23-timing-belts-pulleys-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/23_timing-belts-pulleys_01.jpg",
+      "assets/originals/23_timing-belts-pulleys_02.jpg",
+      "assets/originals/23_timing-belts-pulleys_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Gates — timing belts and pulleys",
+        "url": "https://cms.gates.com/~/media/Files/Gates/Industrial/Power%20Transmission/Catalogs/GatesMectrol_Belt_Pulley_Catalog.pdf"
+      },
+      {
+        "title": "SDP/SI — timing belt reference",
+        "url": "https://shop.sdp-si.com/products/synchronous-drive-belts-pulleys-cables/handbook-of-timing-belts-and-pulleys.html"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-24",
+    "number": 24,
+    "name": "Gear Couplings",
+    "slug": "gear-couplings",
+    "category": "Power Transmission",
+    "categoryKey": "Power Transmission",
+    "description": "Gear-tooth coupling for transmitting high torque between shafts while allowing limited misalignment.",
+    "selection": [
+      "Coupling gear type",
+      "Shaft bores / distance between ends",
+      "Torque / RPM",
+      "Misalignment / lubrication"
+    ],
+    "aliases": [
+      "gear coupling",
+      "gear tooth shaft coupling"
+    ],
+    "images": [
+      "assets/photos/24-gear-couplings-02.webp",
+      "assets/photos/24-gear-couplings-01.webp",
+      "assets/photos/24-gear-couplings-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/24_gear-couplings_01.jpg",
+      "assets/originals/24_gear-couplings_02.jpg",
+      "assets/originals/24_gear-couplings_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": "Some images resemble a flange/rigid coupling; exact gear coupling internals require supplier verification. Primary view selected for clearer geometry; manufacturer/variant still unverified.",
+    "references": [
+      {
+        "title": "Gates — timing belts and pulleys",
+        "url": "https://cms.gates.com/~/media/Files/Gates/Industrial/Power%20Transmission/Catalogs/GatesMectrol_Belt_Pulley_Catalog.pdf"
+      },
+      {
+        "title": "SDP/SI — timing belt reference",
+        "url": "https://shop.sdp-si.com/products/synchronous-drive-belts-pulleys-cables/handbook-of-timing-belts-and-pulleys.html"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-25",
+    "number": 25,
+    "name": "Flexible Couplings",
+    "slug": "flexible-couplings",
+    "category": "Power Transmission",
+    "categoryKey": "Power Transmission",
+    "description": "Flexible shaft coupling used to transmit torque while damping vibration or accommodating limited misalignment.",
+    "selection": [
+      "Pitch / profile / type",
+      "Bore or shaft diameter",
+      "Speed / power / torque",
+      "Material / machine application"
+    ],
+    "aliases": [
+      "jaw coupling",
+      "elastomer coupling"
+    ],
+    "images": [
+      "assets/photos/25-flexible-couplings-01.webp",
+      "assets/photos/25-flexible-couplings-02.webp",
+      "assets/photos/25-flexible-couplings-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/25_flexible-couplings_01.jpg",
+      "assets/originals/25_flexible-couplings_02.jpg",
+      "assets/originals/25_flexible-couplings_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Gates — timing belts and pulleys",
+        "url": "https://cms.gates.com/~/media/Files/Gates/Industrial/Power%20Transmission/Catalogs/GatesMectrol_Belt_Pulley_Catalog.pdf"
+      },
+      {
+        "title": "SDP/SI — timing belt reference",
+        "url": "https://shop.sdp-si.com/products/synchronous-drive-belts-pulleys-cables/handbook-of-timing-belts-and-pulleys.html"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-26",
+    "number": 26,
+    "name": "Bearings & Units",
+    "slug": "bearings-units",
+    "category": "Power Transmission",
+    "categoryKey": "Power Transmission",
+    "description": "Mounted bearing and housing family used for supported rotating shafts.",
+    "selection": [
+      "Pitch / profile / type",
+      "Bore or shaft diameter",
+      "Speed / power / torque",
+      "Material / machine application"
+    ],
+    "aliases": [
+      "bearing housing",
+      "pillow block"
+    ],
+    "images": [
+      "assets/photos/26-bearings-units-01.webp",
+      "assets/photos/26-bearings-units-02.webp",
+      "assets/photos/26-bearings-units-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/26_bearings-units_01.jpg",
+      "assets/originals/26_bearings-units_02.jpg",
+      "assets/originals/26_bearings-units_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Gates — timing belts and pulleys",
+        "url": "https://cms.gates.com/~/media/Files/Gates/Industrial/Power%20Transmission/Catalogs/GatesMectrol_Belt_Pulley_Catalog.pdf"
+      },
+      {
+        "title": "SDP/SI — timing belt reference",
+        "url": "https://shop.sdp-si.com/products/synchronous-drive-belts-pulleys-cables/handbook-of-timing-belts-and-pulleys.html"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-27",
+    "number": 27,
+    "name": "Shafts & Bushes",
+    "slug": "shafts-bushes",
+    "category": "Power Transmission",
+    "categoryKey": "Power Transmission",
+    "description": "Shafts, sleeves and bushings used to support, locate or provide a wear surface for rotating/sliding components.",
+    "selection": [
+      "Pitch / profile / type",
+      "Bore or shaft diameter",
+      "Speed / power / torque",
+      "Material / machine application"
+    ],
+    "aliases": [
+      "steel shaft",
+      "bushing",
+      "sleeve"
+    ],
+    "images": [
+      "assets/photos/27-shafts-bushes-01.webp",
+      "assets/photos/27-shafts-bushes-02.webp",
+      "assets/photos/27-shafts-bushes-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/27_shafts-bushes_01.jpg",
+      "assets/originals/27_shafts-bushes_02.jpg",
+      "assets/originals/27_shafts-bushes_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Gates — timing belts and pulleys",
+        "url": "https://cms.gates.com/~/media/Files/Gates/Industrial/Power%20Transmission/Catalogs/GatesMectrol_Belt_Pulley_Catalog.pdf"
+      },
+      {
+        "title": "SDP/SI — timing belt reference",
+        "url": "https://shop.sdp-si.com/products/synchronous-drive-belts-pulleys-cables/handbook-of-timing-belts-and-pulleys.html"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-28",
+    "number": 28,
+    "name": "Conveyor Components",
+    "slug": "conveyor-components",
+    "category": "Material Handling",
+    "categoryKey": "Material Handling",
+    "description": "Conveyor system parts including guides, frames, belts/slats, supports and drive/return components.",
+    "selection": [
+      "Load requirement / capacity",
+      "Equipment dimensions",
+      "Manual / powered configuration",
+      "Wheel / working environment"
+    ],
+    "aliases": [
+      "conveyor guides",
+      "conveyor spare parts"
+    ],
+    "images": [
+      "assets/photos/28-conveyor-components-01.webp",
+      "assets/photos/28-conveyor-components-02.webp",
+      "assets/photos/28-conveyor-components-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/28_conveyor-components_01.jpg",
+      "assets/originals/28_conveyor-components_02.jpg",
+      "assets/originals/28_conveyor-components_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "KITO India — lifting & materials handling",
+        "url": "https://kito.co.in/kito-hoists/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-29",
+    "number": 29,
+    "name": "Roller Chains",
+    "slug": "roller-chains",
+    "category": "Material Handling",
+    "categoryKey": "Material Handling",
+    "description": "Roller chain for power transmission and conveyor systems, selected by pitch, strand count and load.",
+    "selection": [
+      "Load requirement / capacity",
+      "Equipment dimensions",
+      "Manual / powered configuration",
+      "Wheel / working environment"
+    ],
+    "aliases": [
+      "roller chain",
+      "simplex chain"
+    ],
+    "images": [
+      "assets/photos/29-roller-chains-01.webp",
+      "assets/photos/29-roller-chains-02.webp",
+      "assets/photos/29-roller-chains-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/29_roller-chains_01.jpg",
+      "assets/originals/29_roller-chains_02.jpg",
+      "assets/originals/29_roller-chains_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "KITO India — lifting & materials handling",
+        "url": "https://kito.co.in/kito-hoists/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-30",
+    "number": 30,
+    "name": "Conveyor Rollers",
+    "slug": "conveyor-rollers",
+    "category": "Material Handling",
+    "categoryKey": "Material Handling",
+    "description": "Free-spinning or driven rollers used to support and move goods on conveyor systems.",
+    "selection": [
+      "Load requirement / capacity",
+      "Equipment dimensions",
+      "Manual / powered configuration",
+      "Wheel / working environment"
+    ],
+    "aliases": [
+      "idler roller",
+      "gravity conveyor roller"
+    ],
+    "images": [
+      "assets/photos/30-conveyor-rollers-01.webp",
+      "assets/photos/30-conveyor-rollers-02.webp",
+      "assets/photos/30-conveyor-rollers-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/30_conveyor-rollers_01.jpg",
+      "assets/originals/30_conveyor-rollers_02.jpg",
+      "assets/originals/30_conveyor-rollers_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "KITO India — lifting & materials handling",
+        "url": "https://kito.co.in/kito-hoists/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-31",
+    "number": 31,
+    "name": "Caster Wheels",
+    "slug": "caster-wheels",
+    "category": "Material Handling",
+    "categoryKey": "Material Handling",
+    "description": "Swivel or rigid wheel assemblies mounted to equipment, carts and machinery for controlled movement.",
+    "selection": [
+      "Load requirement / capacity",
+      "Equipment dimensions",
+      "Manual / powered configuration",
+      "Wheel / working environment"
+    ],
+    "aliases": [
+      "caster",
+      "castor wheel"
+    ],
+    "images": [
+      "assets/photos/31-caster-wheels-01.webp",
+      "assets/photos/31-caster-wheels-02.webp",
+      "assets/photos/31-caster-wheels-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/31_caster-wheels_01.jpg",
+      "assets/originals/31_caster-wheels_02.jpg",
+      "assets/originals/31_caster-wheels_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "KITO India — lifting & materials handling",
+        "url": "https://kito.co.in/kito-hoists/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-32",
+    "number": 32,
+    "name": "Hand Pallet Trucks",
+    "slug": "hand-pallet-trucks",
+    "category": "Material Handling",
+    "categoryKey": "Material Handling",
+    "description": "Manual hydraulic pallet truck for floor-level movement of palletized goods.",
+    "selection": [
+      "Load requirement / capacity",
+      "Equipment dimensions",
+      "Manual / powered configuration",
+      "Wheel / working environment"
+    ],
+    "aliases": [
+      "pallet jack",
+      "hand pallet truck"
+    ],
+    "images": [
+      "assets/photos/32-hand-pallet-trucks-01.webp",
+      "assets/photos/32-hand-pallet-trucks-02.webp",
+      "assets/photos/32-hand-pallet-trucks-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/32_hand-pallet-trucks_01.jpg",
+      "assets/originals/32_hand-pallet-trucks_02.jpg",
+      "assets/originals/32_hand-pallet-trucks_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "KITO India — lifting & materials handling",
+        "url": "https://kito.co.in/kito-hoists/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-33",
+    "number": 33,
+    "name": "Stackers",
+    "slug": "stackers",
+    "category": "Material Handling",
+    "categoryKey": "Material Handling",
+    "description": "Manual, semi-electric or electric stacker equipment for lifting and stacking palletized loads.",
+    "selection": [
+      "Load requirement / capacity",
+      "Equipment dimensions",
+      "Manual / powered configuration",
+      "Wheel / working environment"
+    ],
+    "aliases": [
+      "hydraulic stacker",
+      "manual stacker"
+    ],
+    "images": [
+      "assets/photos/33-stackers-01.webp",
+      "assets/photos/33-stackers-02.webp",
+      "assets/photos/33-stackers-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/33_stackers_01.jpg",
+      "assets/originals/33_stackers_02.jpg",
+      "assets/originals/33_stackers_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "KITO India — lifting & materials handling",
+        "url": "https://kito.co.in/kito-hoists/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-34",
+    "number": 34,
+    "name": "Trolleys & Accessories",
+    "slug": "trolleys-accessories",
+    "category": "Material Handling",
+    "categoryKey": "Material Handling",
+    "description": "Industrial platform/hand trolleys and accessories for manual movement of goods.",
+    "selection": [
+      "Load requirement / capacity",
+      "Equipment dimensions",
+      "Manual / powered configuration",
+      "Wheel / working environment"
+    ],
+    "aliases": [
+      "platform trolley",
+      "hand cart"
+    ],
+    "images": [
+      "assets/photos/34-trolleys-accessories-01.webp",
+      "assets/photos/34-trolleys-accessories-02.webp",
+      "assets/photos/34-trolleys-accessories-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/34_trolleys-accessories_01.jpg",
+      "assets/originals/34_trolleys-accessories_02.jpg",
+      "assets/originals/34_trolleys-accessories_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "KITO India — lifting & materials handling",
+        "url": "https://kito.co.in/kito-hoists/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-35",
+    "number": 35,
+    "name": "Bearings",
+    "slug": "bearings",
+    "category": "Industrial Supplies",
+    "categoryKey": "Industrial Supplies",
+    "description": "General bearing sourcing category covering ball, roller, thrust and mounted configurations.",
+    "selection": [
+      "Exact item / model",
+      "Dimensions / material",
+      "Quantity / grade",
+      "Application"
+    ],
+    "aliases": [
+      "ball bearing",
+      "roller bearing"
+    ],
+    "images": [
+      "assets/photos/35-industrial-supplies-bearings-01.webp",
+      "assets/photos/35-industrial-supplies-bearings-02.webp",
+      "assets/photos/35-industrial-supplies-bearings-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/35_industrial-supplies-bearings_01.jpg",
+      "assets/originals/35_industrial-supplies-bearings_02.jpg",
+      "assets/originals/35_industrial-supplies-bearings_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "SKF — principles of selection",
+        "url": "https://www.skf.com/uk/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-36",
+    "number": 36,
+    "name": "Couplings",
+    "slug": "couplings",
+    "category": "Industrial Supplies",
+    "categoryKey": "Industrial Supplies",
+    "description": "General coupling sourcing category covering rigid, flexible, gear, jaw/claw and hose/pipe couplings.",
+    "selection": [
+      "Exact item / model",
+      "Dimensions / material",
+      "Quantity / grade",
+      "Application"
+    ],
+    "aliases": [
+      "shaft coupling"
+    ],
+    "images": [
+      "assets/photos/36-industrial-supplies-couplings-01.webp",
+      "assets/photos/36-industrial-supplies-couplings-02.webp",
+      "assets/photos/36-industrial-supplies-couplings-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/36_industrial-supplies-couplings_01.jpg",
+      "assets/originals/36_industrial-supplies-couplings_02.jpg",
+      "assets/originals/36_industrial-supplies-couplings_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "SKF — principles of selection",
+        "url": "https://www.skf.com/uk/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-37",
+    "number": 37,
+    "name": "Pulleys",
+    "slug": "pulleys",
+    "category": "Industrial Supplies",
+    "categoryKey": "Industrial Supplies",
+    "description": "Pulley family for V-belts, timing belts and related mechanical drive systems.",
+    "selection": [
+      "Exact item / model",
+      "Dimensions / material",
+      "Quantity / grade",
+      "Application"
+    ],
+    "aliases": [
+      "belt pulley",
+      "sheave"
+    ],
+    "images": [
+      "assets/photos/37-industrial-supplies-pulleys-01.webp",
+      "assets/photos/37-industrial-supplies-pulleys-02.webp",
+      "assets/photos/37-industrial-supplies-pulleys-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/37_industrial-supplies-pulleys_01.jpg",
+      "assets/originals/37_industrial-supplies-pulleys_02.jpg",
+      "assets/originals/37_industrial-supplies-pulleys_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "SKF — principles of selection",
+        "url": "https://www.skf.com/uk/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-38",
+    "number": 38,
+    "name": "Industrial Hardware",
+    "slug": "industrial-hardware",
+    "category": "Industrial Supplies",
+    "categoryKey": "Industrial Supplies",
+    "description": "General industrial fasteners, anchors, pins, clips and hardware used for machine assembly and maintenance.",
+    "selection": [
+      "Exact item / model",
+      "Dimensions / material",
+      "Quantity / grade",
+      "Application"
+    ],
+    "aliases": [
+      "nuts",
+      "bolts",
+      "fasteners"
+    ],
+    "images": [
+      "assets/photos/38-industrial-hardware-01.webp",
+      "assets/photos/38-industrial-hardware-02.webp",
+      "assets/photos/38-industrial-hardware-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/38_industrial-hardware_01.jpg",
+      "assets/originals/38_industrial-hardware_02.jpg",
+      "assets/originals/38_industrial-hardware_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "SKF — principles of selection",
+        "url": "https://www.skf.com/uk/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-39",
+    "number": 39,
+    "name": "Maintenance Products",
+    "slug": "maintenance-products",
+    "category": "Industrial Supplies",
+    "categoryKey": "Industrial Supplies",
+    "description": "Maintenance chemicals, lubricants, penetrants and related service products for industrial equipment.",
+    "selection": [
+      "Exact item / model",
+      "Dimensions / material",
+      "Quantity / grade",
+      "Application"
+    ],
+    "aliases": [
+      "maintenance spray",
+      "penetrating oil"
+    ],
+    "images": [
+      "assets/photos/39-maintenance-products-01.webp",
+      "assets/photos/39-maintenance-products-02.webp",
+      "assets/photos/39-maintenance-products-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/39_maintenance-products_01.jpg",
+      "assets/originals/39_maintenance-products_02.jpg",
+      "assets/originals/39_maintenance-products_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "SKF — principles of selection",
+        "url": "https://www.skf.com/uk/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-40",
+    "number": 40,
+    "name": "Workshop Supplies",
+    "slug": "workshop-supplies",
+    "category": "Industrial Supplies",
+    "categoryKey": "Industrial Supplies",
+    "description": "Workshop benches, storage, hand-tool support and maintenance-station supplies.",
+    "selection": [
+      "Exact item / model",
+      "Dimensions / material",
+      "Quantity / grade",
+      "Application"
+    ],
+    "aliases": [
+      "workshop tools",
+      "workbench"
+    ],
+    "images": [
+      "assets/photos/40-workshop-supplies-01.webp",
+      "assets/photos/40-workshop-supplies-02.webp",
+      "assets/photos/40-workshop-supplies-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/40_workshop-supplies_01.jpg",
+      "assets/originals/40_workshop-supplies_02.jpg",
+      "assets/originals/40_workshop-supplies_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "SKF — principles of selection",
+        "url": "https://www.skf.com/uk/products/rolling-bearings/principles-of-rolling-bearing-selection/bearing-selection-process"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-41",
+    "number": 41,
+    "name": "Brass Fittings",
+    "slug": "brass-fittings",
+    "category": "Fittings & Couplings",
+    "categoryKey": "Fittings & Couplings",
+    "description": "Brass connector and adapter family used in pneumatic, hydraulic, water and general fluid systems.",
+    "selection": [
+      "Connection type / standard",
+      "Size / thread / tube OD",
+      "Material / media / pressure",
+      "Mating component / application"
+    ],
+    "aliases": [
+      "brass pipe fitting"
+    ],
+    "images": [
+      "assets/photos/41-brass-fittings-01.webp",
+      "assets/photos/41-brass-fittings-02.webp",
+      "assets/photos/41-brass-fittings-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/41_brass-fittings_01.jpg",
+      "assets/originals/41_brass-fittings_02.jpg",
+      "assets/originals/41_brass-fittings_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Tubes International — Bauer coupling design",
+        "url": "https://www.tubes-international.com/products/industrial-fittings/lever-ball-couplings/bauer-lever-couplings/"
+      },
+      {
+        "title": "PAR Group — Bauer lever closure ring",
+        "url": "https://www.par-group.co.uk/hose-couplings-and-clamps/bauer-couplings/bauer-type-coupling-lever-ring/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-42",
+    "number": 42,
+    "name": "Cam Lock Couplings",
+    "slug": "cam-lock-couplings",
+    "category": "Fittings & Couplings",
+    "categoryKey": "Fittings & Couplings",
+    "description": "Cam-and-groove quick coupling for rapid hose/pipe connection without threaded make-up at every use.",
+    "selection": [
+      "Connection type / standard",
+      "Size / thread / tube OD",
+      "Material / media / pressure",
+      "Mating component / application"
+    ],
+    "aliases": [
+      "camlock",
+      "cam and groove coupling"
+    ],
+    "images": [
+      "assets/photos/42-cam-lock-couplings-01.webp",
+      "assets/photos/42-cam-lock-couplings-02.webp",
+      "assets/photos/42-cam-lock-couplings-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/42_cam-lock-couplings_01.jpg",
+      "assets/originals/42_cam-lock-couplings_02.jpg",
+      "assets/originals/42_cam-lock-couplings_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Tubes International — Bauer coupling design",
+        "url": "https://www.tubes-international.com/products/industrial-fittings/lever-ball-couplings/bauer-lever-couplings/"
+      },
+      {
+        "title": "PAR Group — Bauer lever closure ring",
+        "url": "https://www.par-group.co.uk/hose-couplings-and-clamps/bauer-couplings/bauer-type-coupling-lever-ring/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-43",
+    "number": 43,
+    "name": "Claw Couplings",
+    "slug": "claw-couplings",
+    "category": "Fittings & Couplings",
+    "categoryKey": "Fittings & Couplings",
+    "description": "Claw-style coupling used for fast connection in compressed-air and utility hose systems.",
+    "selection": [
+      "Connection type / standard",
+      "Size / thread / tube OD",
+      "Material / media / pressure",
+      "Mating component / application"
+    ],
+    "aliases": [
+      "claw coupling",
+      "air hose coupling"
+    ],
+    "images": [
+      "assets/photos/43-claw-couplings-01.webp",
+      "assets/photos/43-claw-couplings-02.webp",
+      "assets/photos/43-claw-couplings-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/43_claw-couplings_01.jpg",
+      "assets/originals/43_claw-couplings_02.jpg",
+      "assets/originals/43_claw-couplings_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": "Air-line claw coupling profile must be confirmed against mating part.",
+    "references": [
+      {
+        "title": "Tubes International — Bauer coupling design",
+        "url": "https://www.tubes-international.com/products/industrial-fittings/lever-ball-couplings/bauer-lever-couplings/"
+      },
+      {
+        "title": "PAR Group — Bauer lever closure ring",
+        "url": "https://www.par-group.co.uk/hose-couplings-and-clamps/bauer-couplings/bauer-type-coupling-lever-ring/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-44",
+    "number": 44,
+    "name": "Hydraulic Hex Nipples",
+    "slug": "hydraulic-hex-nipples",
+    "category": "Fittings & Couplings",
+    "categoryKey": "Fittings & Couplings",
+    "description": "Hexagonal threaded nipple/adapter used to join hydraulic or industrial pipe/hose fittings.",
+    "selection": [
+      "Connection type / standard",
+      "Size / thread / tube OD",
+      "Material / media / pressure",
+      "Mating component / application"
+    ],
+    "aliases": [
+      "male hex nipple",
+      "threaded adapter"
+    ],
+    "images": [
+      "assets/photos/44-hydraulic-hex-nipples-01.webp",
+      "assets/photos/44-hydraulic-hex-nipples-02.webp",
+      "assets/photos/44-hydraulic-hex-nipples-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/44_hydraulic-hex-nipples_01.jpg",
+      "assets/originals/44_hydraulic-hex-nipples_02.jpg",
+      "assets/originals/44_hydraulic-hex-nipples_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Tubes International — Bauer coupling design",
+        "url": "https://www.tubes-international.com/products/industrial-fittings/lever-ball-couplings/bauer-lever-couplings/"
+      },
+      {
+        "title": "PAR Group — Bauer lever closure ring",
+        "url": "https://www.par-group.co.uk/hose-couplings-and-clamps/bauer-couplings/bauer-type-coupling-lever-ring/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-45",
+    "number": 45,
+    "name": "Bauer Coupling Sets",
+    "slug": "bauer-coupling-sets",
+    "category": "Fittings & Couplings",
+    "categoryKey": "Fittings & Couplings",
+    "description": "Lever-lock Bauer-style coupling set for large-bore hose and pipe applications such as water, slurry and dewatering.",
+    "selection": [
+      "Bauer coupling type (male/female/ring)",
+      "Hose / flange / thread size",
+      "Material / gasket",
+      "Media / pressure / application"
+    ],
+    "aliases": [
+      "bauer coupling",
+      "lever lock coupling"
+    ],
+    "images": [
+      "assets/photos/45-bauer-coupling-sets-01.webp",
+      "assets/photos/45-bauer-coupling-sets-02.webp",
+      "assets/photos/45-bauer-coupling-sets-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/45_bauer-coupling-sets_01.jpg",
+      "assets/originals/45_bauer-coupling-sets_02.jpg",
+      "assets/originals/45_bauer-coupling-sets_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": "Check lever-lock ball-and-socket geometry before assigning to an exact Bauer SKU.",
+    "references": [
+      {
+        "title": "Tubes International — Bauer coupling design",
+        "url": "https://www.tubes-international.com/products/industrial-fittings/lever-ball-couplings/bauer-lever-couplings/"
+      },
+      {
+        "title": "PAR Group — Bauer lever closure ring",
+        "url": "https://www.par-group.co.uk/hose-couplings-and-clamps/bauer-couplings/bauer-type-coupling-lever-ring/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-46",
+    "number": 46,
+    "name": "PU Pneumatic Fittings",
+    "slug": "pu-pneumatic-fittings",
+    "category": "Fittings & Couplings",
+    "categoryKey": "Fittings & Couplings",
+    "description": "Push-to-connect pneumatic fitting for quick assembly of PU/nylon air tubing.",
+    "selection": [
+      "Connection type / standard",
+      "Size / thread / tube OD",
+      "Material / media / pressure",
+      "Mating component / application"
+    ],
+    "aliases": [
+      "push in pneumatic connector"
+    ],
+    "images": [
+      "assets/photos/46-pu-pneumatic-fittings-01.webp",
+      "assets/photos/46-pu-pneumatic-fittings-02.webp",
+      "assets/photos/46-pu-pneumatic-fittings-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/46_pu-pneumatic-fittings_01.jpg",
+      "assets/originals/46_pu-pneumatic-fittings_02.jpg",
+      "assets/originals/46_pu-pneumatic-fittings_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Tubes International — Bauer coupling design",
+        "url": "https://www.tubes-international.com/products/industrial-fittings/lever-ball-couplings/bauer-lever-couplings/"
+      },
+      {
+        "title": "PAR Group — Bauer lever closure ring",
+        "url": "https://www.par-group.co.uk/hose-couplings-and-clamps/bauer-couplings/bauer-type-coupling-lever-ring/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-47",
+    "number": 47,
+    "name": "PU Tube & Fittings",
+    "slug": "pu-tube-fittings",
+    "category": "Fittings & Couplings",
+    "categoryKey": "Fittings & Couplings",
+    "description": "Polyurethane tubing supplied with compatible push-in pneumatic fittings and connectors.",
+    "selection": [
+      "Connection type / standard",
+      "Size / thread / tube OD",
+      "Material / media / pressure",
+      "Mating component / application"
+    ],
+    "aliases": [
+      "polyurethane pneumatic tube"
+    ],
+    "images": [
+      "assets/photos/47-pu-tube-fittings-01.webp",
+      "assets/photos/47-pu-tube-fittings-02.webp",
+      "assets/photos/47-pu-tube-fittings-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/47_pu-tube-fittings_01.jpg",
+      "assets/originals/47_pu-tube-fittings_02.jpg",
+      "assets/originals/47_pu-tube-fittings_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Tubes International — Bauer coupling design",
+        "url": "https://www.tubes-international.com/products/industrial-fittings/lever-ball-couplings/bauer-lever-couplings/"
+      },
+      {
+        "title": "PAR Group — Bauer lever closure ring",
+        "url": "https://www.par-group.co.uk/hose-couplings-and-clamps/bauer-couplings/bauer-type-coupling-lever-ring/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-48",
+    "number": 48,
+    "name": "Hose Reels",
+    "slug": "hose-reels",
+    "category": "Fittings & Couplings",
+    "categoryKey": "Fittings & Couplings",
+    "description": "Manual or spring-rewind reel used to store and manage flexible hose in workshops and service areas.",
+    "selection": [
+      "Connection type / standard",
+      "Size / thread / tube OD",
+      "Material / media / pressure",
+      "Mating component / application"
+    ],
+    "aliases": [
+      "hose reel",
+      "rewind reel"
+    ],
+    "images": [
+      "assets/photos/48-hose-reels-01.webp",
+      "assets/photos/48-hose-reels-02.webp",
+      "assets/photos/48-hose-reels-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/48_hose-reels_01.jpg",
+      "assets/originals/48_hose-reels_02.jpg",
+      "assets/originals/48_hose-reels_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Tubes International — Bauer coupling design",
+        "url": "https://www.tubes-international.com/products/industrial-fittings/lever-ball-couplings/bauer-lever-couplings/"
+      },
+      {
+        "title": "PAR Group — Bauer lever closure ring",
+        "url": "https://www.par-group.co.uk/hose-couplings-and-clamps/bauer-couplings/bauer-type-coupling-lever-ring/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-49",
+    "number": 49,
+    "name": "Fire Hose with Fittings",
+    "slug": "fire-hose-with-fittings",
+    "category": "Fittings & Couplings",
+    "categoryKey": "Fittings & Couplings",
+    "description": "Lay-flat fire hose assembly supplied with compatible end fittings/couplings.",
+    "selection": [
+      "Connection type / standard",
+      "Size / thread / tube OD",
+      "Material / media / pressure",
+      "Mating component / application"
+    ],
+    "aliases": [
+      "fire fighting hose"
+    ],
+    "images": [
+      "assets/photos/49-fire-hose-with-fittings-01.webp",
+      "assets/photos/49-fire-hose-with-fittings-02.webp",
+      "assets/photos/49-fire-hose-with-fittings-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/49_fire-hose-with-fittings_01.jpg",
+      "assets/originals/49_fire-hose-with-fittings_02.jpg",
+      "assets/originals/49_fire-hose-with-fittings_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Tubes International — Bauer coupling design",
+        "url": "https://www.tubes-international.com/products/industrial-fittings/lever-ball-couplings/bauer-lever-couplings/"
+      },
+      {
+        "title": "PAR Group — Bauer lever closure ring",
+        "url": "https://www.par-group.co.uk/hose-couplings-and-clamps/bauer-couplings/bauer-type-coupling-lever-ring/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-50",
+    "number": 50,
+    "name": "Fire Hydrant Valves",
+    "slug": "fire-hydrant-valves",
+    "category": "Fittings & Couplings",
+    "categoryKey": "Fittings & Couplings",
+    "description": "Hydrant outlet valve used to control and connect pressurized fire-water supply to hose systems.",
+    "selection": [
+      "Valve size / outlet thread",
+      "Type / inlet/outlet standard",
+      "Material / rating",
+      "Fire system requirements"
+    ],
+    "aliases": [
+      "hydrant valve"
+    ],
+    "images": [
+      "assets/photos/50-fire-hydrant-valves-01.webp",
+      "assets/photos/50-fire-hydrant-valves-02.webp",
+      "assets/photos/50-fire-hydrant-valves-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/50_fire-hydrant-valves_01.jpg",
+      "assets/originals/50_fire-hydrant-valves_02.jpg",
+      "assets/originals/50_fire-hydrant-valves_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Tubes International — Bauer coupling design",
+        "url": "https://www.tubes-international.com/products/industrial-fittings/lever-ball-couplings/bauer-lever-couplings/"
+      },
+      {
+        "title": "PAR Group — Bauer lever closure ring",
+        "url": "https://www.par-group.co.uk/hose-couplings-and-clamps/bauer-couplings/bauer-type-coupling-lever-ring/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-51",
+    "number": 51,
+    "name": "Agriculture Canvas Hose",
+    "slug": "agriculture-canvas-hose",
+    "category": "Hoses & Tubes",
+    "categoryKey": "Hoses & Tubes",
+    "description": "Lay-flat canvas/textile hose for agriculture, water discharge and irrigation duties.",
+    "selection": [
+      "Hose ID / OD",
+      "Length & quantity",
+      "Working pressure / temperature",
+      "Fluid / application / end connections"
+    ],
+    "aliases": [
+      "canvas irrigation hose"
+    ],
+    "images": [
+      "assets/photos/51-agriculture-canvas-hose-01.webp",
+      "assets/photos/51-agriculture-canvas-hose-02.webp",
+      "assets/photos/51-agriculture-canvas-hose-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/51_agriculture-canvas-hose_01.jpg",
+      "assets/originals/51_agriculture-canvas-hose_02.jpg",
+      "assets/originals/51_agriculture-canvas-hose_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Continental — hose selection requirements",
+        "url": "https://www.hoseselect.com/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-52",
+    "number": 52,
+    "name": "Aluminium Chimney Hose",
+    "slug": "aluminium-chimney-hose",
+    "category": "Hoses & Tubes",
+    "categoryKey": "Hoses & Tubes",
+    "description": "Flexible metallic chimney/flue hose used for venting and exhaust routing in appropriate temperature conditions.",
+    "selection": [
+      "Hose ID / OD",
+      "Length & quantity",
+      "Working pressure / temperature",
+      "Fluid / application / end connections"
+    ],
+    "aliases": [
+      "chimney liner",
+      "flue duct"
+    ],
+    "images": [
+      "assets/photos/52-aluminium-chimney-hose-01.webp",
+      "assets/photos/52-aluminium-chimney-hose-02.webp",
+      "assets/photos/52-aluminium-chimney-hose-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/52_aluminium-chimney-hose_01.jpg",
+      "assets/originals/52_aluminium-chimney-hose_02.jpg",
+      "assets/originals/52_aluminium-chimney-hose_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Continental — hose selection requirements",
+        "url": "https://www.hoseselect.com/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-53",
+    "number": 53,
+    "name": "Aluminium Flexible Hose",
+    "slug": "aluminium-flexible-hose",
+    "category": "Hoses & Tubes",
+    "categoryKey": "Hoses & Tubes",
+    "description": "Corrugated aluminium flexible hose for ventilation, exhaust and ducting applications.",
+    "selection": [
+      "Hose ID / OD",
+      "Length & quantity",
+      "Working pressure / temperature",
+      "Fluid / application / end connections"
+    ],
+    "aliases": [
+      "aluminium duct"
+    ],
+    "images": [
+      "assets/photos/53-aluminium-flexible-hose-01.webp",
+      "assets/photos/53-aluminium-flexible-hose-02.webp",
+      "assets/photos/53-aluminium-flexible-hose-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/53_aluminium-flexible-hose_01.jpg",
+      "assets/originals/53_aluminium-flexible-hose_02.jpg",
+      "assets/originals/53_aluminium-flexible-hose_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Continental — hose selection requirements",
+        "url": "https://www.hoseselect.com/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-54",
+    "number": 54,
+    "name": "PU Hose",
+    "slug": "pu-hose",
+    "category": "Hoses & Tubes",
+    "categoryKey": "Hoses & Tubes",
+    "description": "Polyurethane hose/tube known for flexibility, abrasion resistance and pneumatic/industrial utility use.",
+    "selection": [
+      "Hose ID / OD",
+      "Length & quantity",
+      "Working pressure / temperature",
+      "Fluid / application / end connections"
+    ],
+    "aliases": [
+      "polyurethane hose",
+      "pu hose"
+    ],
+    "images": [
+      "assets/photos/54-pu-hose-01.webp",
+      "assets/photos/54-pu-hose-02.webp",
+      "assets/photos/54-pu-hose-03.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/54_pu-hose_01.jpg",
+      "assets/originals/54_pu-hose_02.jpg",
+      "assets/originals/54_pu-hose_03.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Continental — hose selection requirements",
+        "url": "https://www.hoseselect.com/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-55",
+    "number": 55,
+    "name": "Silicon High Temperature Hose",
+    "slug": "silicon-high-temperature-hose",
+    "category": "Hoses & Tubes",
+    "categoryKey": "Hoses & Tubes",
+    "description": "Silicone-coated high-temperature flexible hose for hot-air, fumes and ventilation/extraction duty.",
+    "selection": [
+      "Silicone grade / hose construction",
+      "Temperature & media",
+      "ID / length",
+      "Bend radius & application"
+    ],
+    "aliases": [
+      "silicone high temperature hose",
+      "hot air duct"
+    ],
+    "images": [
+      "assets/photos/55-silicon-high-temperature-hose-01.webp",
+      "assets/photos/55-silicon-high-temperature-hose-02.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/55_silicon-high-temperature-hose_01.jpg",
+      "assets/originals/55_silicon-high-temperature-hose_02.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": "Source uses “Silicon”; standard material term is “silicone”. Confirm construction and temperature rating.",
+    "references": [
+      {
+        "title": "Continental — hose selection requirements",
+        "url": "https://www.hoseselect.com/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-56",
+    "number": 56,
+    "name": "PVC Thunder Hose",
+    "slug": "pvc-thunder-hose",
+    "category": "Hoses & Tubes",
+    "categoryKey": "Hoses & Tubes",
+    "description": "Transparent PVC hose reinforced with a steel spring helix for suction/delivery applications.",
+    "selection": [
+      "Internal diameter",
+      "Wire helix and wall type",
+      "Working vacuum/pressure",
+      "Media / length"
+    ],
+    "aliases": [
+      "spring wire reinforced pvc hose",
+      "thunder hose"
+    ],
+    "images": [
+      "assets/photos/56-pvc-thunder-hose-01.webp",
+      "assets/photos/56-pvc-thunder-hose-02.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/56_pvc-thunder-hose_01.jpg",
+      "assets/originals/56_pvc-thunder-hose_02.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Continental — hose selection requirements",
+        "url": "https://www.hoseselect.com/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-57",
+    "number": 57,
+    "name": "PVC Duct Hose",
+    "slug": "pvc-duct-hose",
+    "category": "Hoses & Tubes",
+    "categoryKey": "Hoses & Tubes",
+    "description": "Flexible PVC duct hose with spiral reinforcement for air, dust, light material and ventilation transfer.",
+    "selection": [
+      "Hose ID / OD",
+      "Length & quantity",
+      "Working pressure / temperature",
+      "Fluid / application / end connections"
+    ],
+    "aliases": [
+      "flexible pvc duct"
+    ],
+    "images": [
+      "assets/photos/57-pvc-duct-hose-01.webp",
+      "assets/photos/57-pvc-duct-hose-02.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/57_pvc-duct-hose_01.jpg",
+      "assets/originals/57_pvc-duct-hose_02.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Continental — hose selection requirements",
+        "url": "https://www.hoseselect.com/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-58",
+    "number": 58,
+    "name": "PVC Blue Flat Hose",
+    "slug": "pvc-blue-flat-hose",
+    "category": "Hoses & Tubes",
+    "categoryKey": "Hoses & Tubes",
+    "description": "Blue PVC lay-flat hose designed to flatten when empty and carry water/discharge media under pressure.",
+    "selection": [
+      "Hose ID / OD",
+      "Length & quantity",
+      "Working pressure / temperature",
+      "Fluid / application / end connections"
+    ],
+    "aliases": [
+      "layflat hose",
+      "lay flat hose"
+    ],
+    "images": [
+      "assets/photos/58-pvc-blue-flat-hose-01.webp",
+      "assets/photos/58-pvc-blue-flat-hose-02.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/58_pvc-blue-flat-hose_01.jpg",
+      "assets/originals/58_pvc-blue-flat-hose_02.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Continental — hose selection requirements",
+        "url": "https://www.hoseselect.com/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-59",
+    "number": 59,
+    "name": "PVC Braided Green Hose",
+    "slug": "pvc-braided-green-hose",
+    "category": "Hoses & Tubes",
+    "categoryKey": "Hoses & Tubes",
+    "description": "Green transparent PVC hose reinforced with textile braid for water, air and general low/medium-pressure transfer.",
+    "selection": [
+      "Hose ID / OD",
+      "Length & quantity",
+      "Working pressure / temperature",
+      "Fluid / application / end connections"
+    ],
+    "aliases": [
+      "green braided hose"
+    ],
+    "images": [
+      "assets/photos/59-pvc-braided-green-hose-01.webp",
+      "assets/photos/59-pvc-braided-green-hose-02.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/59_pvc-braided-green-hose_01.jpg",
+      "assets/originals/59_pvc-braided-green-hose_02.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Continental — hose selection requirements",
+        "url": "https://www.hoseselect.com/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-60",
+    "number": 60,
+    "name": "PVC Braided Hose",
+    "slug": "pvc-braided-hose",
+    "category": "Hoses & Tubes",
+    "categoryKey": "Hoses & Tubes",
+    "description": "Transparent PVC hose with textile braided reinforcement for air, water and compatible fluid transfer.",
+    "selection": [
+      "Hose ID / OD",
+      "Length & quantity",
+      "Working pressure / temperature",
+      "Fluid / application / end connections"
+    ],
+    "aliases": [
+      "transparent pvc braided hose"
+    ],
+    "images": [
+      "assets/photos/60-pvc-braided-hose-01.webp",
+      "assets/photos/60-pvc-braided-hose-02.webp"
+    ],
+    "sourceImages": [
+      "assets/originals/60_pvc-braided-hose_01.jpg",
+      "assets/originals/60_pvc-braided-hose_02.jpg"
+    ],
+    "mediaStatus": "USER_ZIP",
+    "mediaSource": "User-supplied 174-image ZIP",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Continental — hose selection requirements",
+        "url": "https://www.hoseselect.com/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-61",
+    "number": 61,
+    "name": "PVC Green Suction Hose",
+    "slug": "pvc-green-suction-hose",
+    "category": "Hoses & Tubes",
+    "categoryKey": "Hoses & Tubes",
+    "description": "Green spiral-reinforced PVC suction hose for water, agriculture and industrial suction/delivery applications.",
+    "selection": [
+      "Hose ID / OD",
+      "Length & quantity",
+      "Working pressure / temperature",
+      "Fluid / application / end connections"
+    ],
+    "aliases": [
+      "green spiral pvc suction"
+    ],
+    "images": [],
+    "sourceImages": [],
+    "mediaStatus": "PENDING_SUPPLIER_PHOTO",
+    "mediaSource": "No exact locally supplied photograph",
+    "visualConfidence": "UNKNOWN",
+    "mediaNote": "The image ZIP ends before this product; its distinct green suction-hose photo is not supplied.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Continental — hose selection requirements",
+        "url": "https://www.hoseselect.com/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-62",
+    "number": 62,
+    "name": "PVC-HD Grey Suction Hose",
+    "slug": "pvc-hd-grey-suction-hose",
+    "category": "Hoses & Tubes",
+    "categoryKey": "Hoses & Tubes",
+    "description": "Heavy-duty grey PVC suction hose with spiral reinforcement for water and compatible industrial media.",
+    "selection": [
+      "Hose ID / OD",
+      "Length & quantity",
+      "Working pressure / temperature",
+      "Fluid / application / end connections"
+    ],
+    "aliases": [
+      "grey pvc heavy duty suction"
+    ],
+    "images": [
+      "assets/photos/62-pvc-hd-grey-suction-hose-pdf.webp"
+    ],
+    "sourceImages": [
+      "assets/pdf-reference/62-pdf-page-48.jpg"
+    ],
+    "mediaStatus": "PDF_REFERENCE",
+    "mediaSource": "User-supplied product reference PDF, page 48",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Continental — hose selection requirements",
+        "url": "https://www.hoseselect.com/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-63",
+    "number": 63,
+    "name": "PVC Vinyl Hose",
+    "slug": "pvc-vinyl-hose",
+    "category": "Hoses & Tubes",
+    "categoryKey": "Hoses & Tubes",
+    "description": "Clear flexible PVC/vinyl tube for low-pressure fluid, drainage or general transfer applications.",
+    "selection": [
+      "Hose ID / OD",
+      "Length & quantity",
+      "Working pressure / temperature",
+      "Fluid / application / end connections"
+    ],
+    "aliases": [
+      "clear vinyl tube"
+    ],
+    "images": [
+      "assets/photos/63-pvc-vinyl-hose-pdf.webp"
+    ],
+    "sourceImages": [
+      "assets/pdf-reference/63-pdf-page-49.jpg"
+    ],
+    "mediaStatus": "PDF_REFERENCE",
+    "mediaSource": "User-supplied product reference PDF, page 49",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Continental — hose selection requirements",
+        "url": "https://www.hoseselect.com/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-64",
+    "number": 64,
+    "name": "Rubber Hydraulic Hose",
+    "slug": "rubber-hydraulic-hose",
+    "category": "Hoses & Tubes",
+    "categoryKey": "Hoses & Tubes",
+    "description": "Rubber hydraulic hose reinforced for high-pressure hydraulic fluid transfer; hose standard and pressure class must be specified.",
+    "selection": [
+      "Required standard (e.g., SAE/EN)",
+      "Hose ID / pressure rating",
+      "Fitting type / length",
+      "Fluid / impulse / temperature"
+    ],
+    "aliases": [
+      "hydraulic rubber hose"
+    ],
+    "images": [],
+    "sourceImages": [],
+    "mediaStatus": "PENDING_SUPPLIER_PHOTO",
+    "mediaSource": "No exact locally supplied photograph",
+    "visualConfidence": "UNKNOWN",
+    "mediaNote": "No product photo in the ZIP or matching PDF page.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Continental — hose selection requirements",
+        "url": "https://www.hoseselect.com/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-65",
+    "number": 65,
+    "name": "Rubber PT Hose",
+    "slug": "rubber-pt-hose",
+    "category": "Hoses & Tubes",
+    "categoryKey": "Hoses & Tubes",
+    "description": "Rubber pressure/utility hose family; confirm exact media, pressure, reinforcement and temperature requirements.",
+    "selection": [
+      "Exact PT designation / manufacturer",
+      "Hose material / construction",
+      "ID / pressure / media",
+      "Length / fittings"
+    ],
+    "aliases": [
+      "rubber pressure tube"
+    ],
+    "images": [],
+    "sourceImages": [],
+    "mediaStatus": "PENDING_SUPPLIER_PHOTO",
+    "mediaSource": "No exact locally supplied photograph",
+    "visualConfidence": "UNKNOWN",
+    "mediaNote": "PDF image looks like a blue plastic coiled hose; rubber PT identity is not visually established.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Continental — hose selection requirements",
+        "url": "https://www.hoseselect.com/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-66",
+    "number": 66,
+    "name": "PVC Welding Hose",
+    "slug": "pvc-welding-hose",
+    "category": "Hoses & Tubes",
+    "categoryKey": "Hoses & Tubes",
+    "description": "Twin-line or colour-coded PVC welding hose used for oxygen/fuel-gas delivery in welding and cutting systems.",
+    "selection": [
+      "Gas type / colour coding",
+      "Hose ID & length",
+      "Working pressure / standard",
+      "Connections / application"
+    ],
+    "aliases": [
+      "welding twin hose",
+      "oxygen acetylene"
+    ],
+    "images": [
+      "assets/photos/66-pvc-welding-hose-pdf.webp"
+    ],
+    "sourceImages": [
+      "assets/pdf-reference/66-pdf-page-51.jpg"
+    ],
+    "mediaStatus": "PDF_REFERENCE",
+    "mediaSource": "User-supplied product reference PDF, page 51",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Continental — hose selection requirements",
+        "url": "https://www.hoseselect.com/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-67",
+    "number": 67,
+    "name": "PVC Yellow Spray Hose",
+    "slug": "pvc-yellow-spray-hose",
+    "category": "Hoses & Tubes",
+    "categoryKey": "Hoses & Tubes",
+    "description": "Yellow reinforced PVC spray hose used with agricultural and industrial sprayers.",
+    "selection": [
+      "Spray pressure & hose ID",
+      "Roll length",
+      "Media / temperature",
+      "End fittings"
+    ],
+    "aliases": [
+      "pvc agricultural spray hose",
+      "yellow spray hose"
+    ],
+    "images": [],
+    "sourceImages": [],
+    "mediaStatus": "PENDING_SUPPLIER_PHOTO",
+    "mediaSource": "No exact locally supplied photograph",
+    "visualConfidence": "UNKNOWN",
+    "mediaNote": "No product photo in the ZIP or matching PDF page.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Continental — hose selection requirements",
+        "url": "https://www.hoseselect.com/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-68",
+    "number": 68,
+    "name": "Rubber Carbon Free Hose",
+    "slug": "rubber-carbon-free-hose",
+    "category": "Hoses & Tubes",
+    "categoryKey": "Hoses & Tubes",
+    "description": "Carbon-free rubber hose intended for electrical/industrial applications where conductive carbon contamination is undesirable.",
+    "selection": [
+      "Insulation/anti-static requirement",
+      "Hose construction / grade",
+      "Size & pressure",
+      "Application / manufacturer datasheet"
+    ],
+    "aliases": [
+      "carbon free rubber hose"
+    ],
+    "images": [],
+    "sourceImages": [],
+    "mediaStatus": "PENDING_SUPPLIER_PHOTO",
+    "mediaSource": "No exact locally supplied photograph",
+    "visualConfidence": "UNKNOWN",
+    "mediaNote": "PDF page is an illustrative cutaway, not a verified photograph of the supplied product.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Continental — hose selection requirements",
+        "url": "https://www.hoseselect.com/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-69",
+    "number": 69,
+    "name": "LDPE Chemical Dosing Tube",
+    "slug": "ldpe-chemical-dosing-tube",
+    "category": "Hoses & Tubes",
+    "categoryKey": "Hoses & Tubes",
+    "description": "Small-bore LDPE tube used for chemical dosing and low-pressure fluid metering systems.",
+    "selection": [
+      "Hose ID / OD",
+      "Length & quantity",
+      "Working pressure / temperature",
+      "Fluid / application / end connections"
+    ],
+    "aliases": [
+      "ldpe dosing tube"
+    ],
+    "images": [
+      "assets/photos/69-ldpe-chemical-dosing-tube-pdf.webp"
+    ],
+    "sourceImages": [
+      "assets/pdf-reference/69-pdf-page-53.jpg"
+    ],
+    "mediaStatus": "PDF_REFERENCE",
+    "mediaSource": "User-supplied product reference PDF, page 53",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Continental — hose selection requirements",
+        "url": "https://www.hoseselect.com/"
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-70",
+    "number": 70,
+    "name": "PE Backer Rod",
+    "slug": "pe-backer-rod",
+    "category": "Supporting Products",
+    "categoryKey": "Supporting Products",
+    "description": "Closed-cell polyethylene backer rod used as joint filler and sealant backing in construction joints.",
+    "selection": [
+      "Rod diameter / roll length",
+      "Closed-cell grade",
+      "Joint width & depth",
+      "Quantity"
+    ],
+    "aliases": [
+      "polyethylene backer rod"
+    ],
+    "images": [
+      "assets/photos/70-pe-backer-rod-pdf.webp"
+    ],
+    "sourceImages": [
+      "assets/pdf-reference/70-pdf-page-54.jpg"
+    ],
+    "mediaStatus": "PDF_REFERENCE",
+    "mediaSource": "User-supplied product reference PDF, page 54",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Supplier product and dimensions to be confirmed during quotation",
+        "url": null
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-71",
+    "number": 71,
+    "name": "PVC Water Stopper",
+    "slug": "pvc-water-stopper",
+    "category": "Supporting Products",
+    "categoryKey": "Supporting Products",
+    "description": "Extruded PVC waterstop profile embedded in concrete joints to limit water migration through the joint.",
+    "selection": [
+      "Waterstop profile / width",
+      "Concrete joint type",
+      "PVC grade",
+      "Application / quantity"
+    ],
+    "aliases": [
+      "pvc waterstop",
+      "construction water bar"
+    ],
+    "images": [],
+    "sourceImages": [],
+    "mediaStatus": "PENDING_SUPPLIER_PHOTO",
+    "mediaSource": "No exact locally supplied photograph",
+    "visualConfidence": "UNKNOWN",
+    "mediaNote": "PDF page shows an infrastructure scene rather than a clearly identifiable PVC waterstop profile.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Supplier product and dimensions to be confirmed during quotation",
+        "url": null
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-72",
+    "number": 72,
+    "name": "PVC Hose Fittings",
+    "slug": "pvc-hose-fittings",
+    "category": "Supporting Products",
+    "categoryKey": "Supporting Products",
+    "description": "PVC hose fittings used to join, terminate or adapt compatible PVC hose systems.",
+    "selection": [
+      "Exact type / size",
+      "Material / grade",
+      "Mating part / dimensions",
+      "Quantity / application"
+    ],
+    "aliases": [
+      "pvc hose tail",
+      "pvc fitting"
+    ],
+    "images": [],
+    "sourceImages": [],
+    "mediaStatus": "PENDING_SUPPLIER_PHOTO",
+    "mediaSource": "No exact locally supplied photograph",
+    "visualConfidence": "UNKNOWN",
+    "mediaNote": "PDF image includes another vendor’s watermark; not suitable as a public product photo.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Supplier product and dimensions to be confirmed during quotation",
+        "url": null
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-73",
+    "number": 73,
+    "name": "SS M6 Bolt Nut Clamp",
+    "slug": "ss-m6-bolt-nut-clamp",
+    "category": "Supporting Products",
+    "categoryKey": "Supporting Products",
+    "description": "Heavy-duty stainless-steel two-bolt/M6 style clamp for securing hose to fittings.",
+    "selection": [
+      "Bolt specification M6",
+      "Hose OD / clamp adjustment range",
+      "Stainless-steel grade",
+      "Band width / application"
+    ],
+    "aliases": [
+      "m6 stainless steel bolt clamp",
+      "two bolt hose clamp"
+    ],
+    "images": [],
+    "sourceImages": [],
+    "mediaStatus": "PENDING_SUPPLIER_PHOTO",
+    "mediaSource": "No exact locally supplied photograph",
+    "visualConfidence": "UNKNOWN",
+    "mediaNote": "No product photo in the ZIP or matching PDF page.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Supplier product and dimensions to be confirmed during quotation",
+        "url": null
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  },
+  {
+    "id": "MNE-74",
+    "number": 74,
+    "name": "SS Hose Clips",
+    "slug": "ss-hose-clips",
+    "category": "Supporting Products",
+    "categoryKey": "Supporting Products",
+    "description": "Stainless-steel worm-drive hose clips for securing flexible hose around barbed or smooth fittings.",
+    "selection": [
+      "Clamp adjustment range",
+      "Band width / worm drive type",
+      "Stainless-steel grade",
+      "Quantity / application"
+    ],
+    "aliases": [
+      "stainless steel hose clip",
+      "worm drive clamp"
+    ],
+    "images": [
+      "assets/photos/74-ss-hose-clips-pdf.webp"
+    ],
+    "sourceImages": [
+      "assets/pdf-reference/74-pdf-page-57.jpg"
+    ],
+    "mediaStatus": "PDF_REFERENCE",
+    "mediaSource": "User-supplied product reference PDF, page 57",
+    "visualConfidence": "VISUAL_CATEGORY_ONLY",
+    "mediaNote": "Reference product-family image; exact manufacturer, model and specifications require confirmation.",
+    "visualReview": null,
+    "references": [
+      {
+        "title": "Supplier product and dimensions to be confirmed during quotation",
+        "url": null
+      }
+    ],
+    "publishedStockClaim": false,
+    "technicalValuesVerified": false
+  }
+]
