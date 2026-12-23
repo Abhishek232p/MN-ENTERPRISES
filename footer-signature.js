@@ -1325,6 +1325,7 @@
     pointer.ndcY = clamp(ndcY, -1, 1);
     pointer.isTouch = !!isTouch;
     pointer.active = true;
+    stage.classList.add('legacy-interacted');
   }
 
   function clearPointer() {

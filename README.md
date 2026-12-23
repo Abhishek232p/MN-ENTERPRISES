@@ -2,7 +2,12 @@
 
 **Business:** MN Enterprises | Vasai–Virar, Maharashtra | WhatsApp: +91 74481 06295.
 
-## Run
+## Live Site
+
+- **Production (GitHub Pages):** https://abhishek232p.github.io/MN-ENTERPRISES/ (`gh-pages` branch)
+- **Media audit board:** https://abhishek232p.github.io/MN-ENTERPRISES/media-map.html
+
+## Run Locally
 
 Open `index.html` by double-clicking in a browser. This is a static site (no build tooling/backend needed).
 

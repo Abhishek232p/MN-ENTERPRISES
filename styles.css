@@ -33,4 +33,38 @@
 .legacy-meta a{color:#dfd4bf;transition:color 180ms ease}
 .legacy-meta a:hover{color:#f3dfb8}
 @media(max-width:720px){.legacy-stage{height:clamp(340px,54vh,460px);min-height:340px}.legacy-caption{letter-spacing:.22em;text-indent:.22em;bottom:18px;font-size:8.5px}.legacy-meta{padding-top:22px;padding-bottom:24px}}
-@media(prefers-reduced-motion:reduce){#legacyCanvas{cursor:default}}
+@media(prefers-reduced-motion:reduce){#legacyCanvas{cursor:default}.legacy-hint{display:none}}
+/* Craft & UX polish: tactile press states, focus rings, smooth modals/drawer, toast & footer alignment */
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #4e7d71;outline-offset:2px}
+.legacy-footer a:focus-visible{outline-color:#d4b77f}
+.button,.small-button,.filter-btn,.quote-button,.icon-button,.close-icon,.category-tile,.thumb{transition:transform 160ms cubic-bezier(.23,1,.32,1),background-color 180ms ease,border-color 180ms ease,color 180ms ease,box-shadow 220ms ease}
+.button:active,.small-button:active,.filter-btn:active,.quote-button:active,.icon-button:active,.close-icon:active,.category-tile:active,.thumb:active{transform:scale(.97)}
+.button:disabled{opacity:.48;cursor:not-allowed;transform:none}
+@media(hover:hover) and (pointer:fine){.category-tile:hover{background:#eaf0e7;transform:translateY(-2px)}.product-card:hover{box-shadow:0 14px 35px rgba(13,32,38,.095);transform:translateY(-2px)}.product-card:hover .card-img img{transform:scale(1.035)}}
+@media(hover:none){.category-tile:hover,.product-card:hover{transform:none;box-shadow:none}.product-card:hover .card-img img{transform:none}}
+.quote-count.is-bumped{animation:countPop 260ms cubic-bezier(.23,1,.32,1)}
+@keyframes countPop{0%{transform:scale(1)}45%{transform:scale(1.26)}100%{transform:scale(1)}}
+.scrim{opacity:0;transition:opacity 220ms ease}
+.scrim.is-open{opacity:1}
+.product-dialog .dialog-shell{opacity:0;transform:scale(.96) translateY(8px);transition:opacity 200ms cubic-bezier(.23,1,.32,1),transform 220ms cubic-bezier(.23,1,.32,1)}
+.product-dialog.is-open .dialog-shell{opacity:1;transform:scale(1) translateY(0)}
+.quote-drawer{transform:translateX(100%);transition:transform 260ms cubic-bezier(.32,.72,0,1)}
+.quote-drawer.is-open{transform:translateX(0)}
+.drawer-head-actions{display:flex;align-items:center;gap:10px}
+.drawer-clear{border:0;background:transparent;color:#7d5347;font-size:11px;font-weight:650;text-decoration:underline;text-underline-offset:3px;padding:6px 4px}
+.drawer-clear:hover{color:#5e3429}
+.copy-enquiry{margin-top:9px}
+.quote-drawer label{display:block;font-size:11px;font-weight:650;color:#384e49;margin-bottom:14px}
+.quote-drawer label input,.quote-drawer label textarea{display:block;width:100%;margin-top:7px}
+.quote-drawer .mini-actions label .qty-input{display:inline-block;width:72px;margin:0 0 0 6px}
+.site-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(14px);opacity:0;z-index:120;display:flex;align-items:center;gap:14px;max-width:calc(100vw - 28px);background:#12282d;color:#edf2ee;border:1px solid rgba(197,223,183,.28);border-radius:999px;padding:10px 14px 10px 18px;font-size:12px;font-weight:500;box-shadow:0 16px 42px rgba(5,18,22,.28);transition:opacity 200ms ease,transform 220ms cubic-bezier(.23,1,.32,1)}
+.site-toast.is-open{opacity:1;transform:translateX(-50%) translateY(0)}
+.site-toast button{border:0;background:#c5dfb7;color:#14272b;border-radius:999px;padding:6px 12px;font-size:11px;font-weight:800;white-space:nowrap}
+.site-toast button:hover{background:#d7eccb}
+.legacy-meta p{margin:0}
+.legacy-hint{position:absolute;top:18px;right:22px;z-index:4;pointer-events:none;font-size:9px;letter-spacing:.26em;text-transform:uppercase;color:rgba(218,207,187,.42);opacity:0;transition:opacity 600ms ease}
+.legacy-stage.legacy-formed .legacy-hint{opacity:1}
+.legacy-stage.legacy-interacted .legacy-hint,.legacy-stage.legacy-is-fallback .legacy-hint,.legacy-stage.legacy-reduced .legacy-hint{opacity:0}
+.legacy-hint .hint-touch{display:none}
+@media(hover:none) and (pointer:coarse){.legacy-hint .hint-pointer{display:none}.legacy-hint .hint-touch{display:inline}}
+@media(max-width:720px){.legacy-hint{top:14px;right:16px;font-size:8px;letter-spacing:.2em}}
