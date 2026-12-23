@@ -1020,7 +1020,7 @@
     const width = Math.max(300, Math.round(rect.width));
     const height = Math.max(280, Math.round(rect.height));
     const nextMode = width < 820 ? 'mobile' : width < 1180 ? 'tablet' : 'desktop';
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, width < 820 ? 1.5 : 2));
     renderer.setSize(width, height, false);
     if (nextMode !== currentModeKey) {
       currentModeKey = nextMode;
@@ -1032,7 +1032,7 @@
       const vFov = (camera.fov * Math.PI) / 180;
       worldH = 2 * Math.tan(vFov * 0.5) * cameraZ;
       worldW = worldH * camera.aspect;
-      if (pointMat) pointMat.uniforms.uPixelRatio.value = Math.min(window.devicePixelRatio || 1, 2);
+      if (pointMat) pointMat.uniforms.uPixelRatio.value = Math.min(window.devicePixelRatio || 1, width < 820 ? 1.5 : 2);
     }
     renderer.render(scene, camera);
   }
@@ -1045,8 +1045,8 @@
       const width = Math.max(300, Math.round(rect.width));
       const height = Math.max(280, Math.round(rect.height));
 
-      renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
-      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: width < 820 ? 'default' : 'high-performance' });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, width < 820 ? 1.5 : 2));
       renderer.setSize(width, height, false);
       renderer.toneMapping = THREE.ACESFilmicToneMapping;
       renderer.toneMappingExposure = 1.02;

@@ -67,6 +67,69 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,te
 .button.light.quick-wa-btn{margin:-10px 0 22px;background:#eef5ee;border-color:#c3dbc3;color:#184232}
 .button.light.quick-wa-btn:hover:not(:disabled){background:#dfeee0;border-color:#97c29c}
 @media(max-width:620px){.small-button.direct-wa{font-size:10px;gap:5px;padding:7px 6px}}
+/* Cross-device smoothness: zero overflow down to 320px, zero iOS auto-zoom, safe areas, 60fps scroll */
+html,body{overflow-x:clip;-webkit-text-size-adjust:100%}
+a,button,select,input,textarea{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.site-header{backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transform:translateZ(0)}
+.product-card{content-visibility:auto;contain-intrinsic-size:auto 460px}
+.filter-row,.drawer-scroll,.dialog-shell{-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.quote-drawer{height:100vh;height:100dvh;padding-bottom:env(safe-area-inset-bottom)}
+.dialog-shell{max-height:92vh;max-height:92dvh}
+.site-toast{bottom:max(20px,calc(14px + env(safe-area-inset-bottom)))}
+.legacy-meta{padding-bottom:max(24px,calc(16px + env(safe-area-inset-bottom)))}
+.mobile-links:not([hidden]){animation:menuDrop 180ms cubic-bezier(.23,1,.32,1)}
+@keyframes menuDrop{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:translateY(0)}}
+.product-dialog .dialog-shell{border-radius:6px}
+@media(max-width:900px),(pointer:coarse){
+  /* Prevent iOS Safari / iPadOS auto-zoom on input focus (requires >=16px) */
+  input,select,textarea,.search-field input,.select-wrap select,.quote-drawer input,.quote-drawer textarea,.qty-input,.spec-input{font-size:16px!important}
+}
+@media(max-width:900px){
+  .site-header .nav{gap:12px}
+  .brand{min-width:0}
+  .card-img{aspect-ratio:4/3;height:auto}
+}
+@media(max-width:620px){
+  .nav{gap:8px;height:62px}
+  .brand{gap:9px}
+  .nav-controls{gap:5px;flex:none}
+  .product-card{contain-intrinsic-size:auto 390px}
+  .hero-visual{min-height:0;aspect-ratio:1.08/1}
+  .hero-main img{min-height:0}
+  .card-actions .small-button{min-height:40px}
+  .drawer-header{padding:18px 16px}
+  .drawer-scroll{padding:16px 16px max(26px,env(safe-area-inset-bottom))}
+  .product-dialog{inset:2vh 2.5vw}
+  .dialog-shell{max-height:96vh;max-height:96dvh}
+}
+@media(max-width:410px){
+  .wrap{padding-left:14px;padding-right:14px}
+  .info-inner{gap:8px;font-size:8.5px}
+  .nav{gap:6px;height:58px}
+  .brand{gap:8px}
+  .brand-mark{height:27px;gap:2.5px}
+  .brand-mark b{width:5px}
+  .brand-copy strong{font-size:10.5px;letter-spacing:.095em}
+  .site-header .brand-copy small{display:none}
+  .quote-list-word{display:none}
+  .icon-button{width:35px;height:36px}
+  .quote-button{min-height:36px;padding:0 9px;gap:5px;font-size:11px}
+  .quote-count{min-width:19px;height:19px;font-size:10px}
+  .hero{padding-top:34px}
+  .hero h1{font-size:clamp(36px,11vw,46px)}
+  .hero-proof{gap:10px;flex-wrap:wrap}
+  .proof-divider{height:22px}
+  .product-grid{gap:8px}
+  .card-content{padding:12px 10px}
+  .card-actions .small-button{font-size:10.5px;padding:7px 6px}
+}
+@media(max-width:340px){
+  .info-inner>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:58%}
+  .brand-copy strong{font-size:9.5px;letter-spacing:.06em}
+  .icon-button{width:32px;height:34px}
+  .quote-button{min-height:34px;padding:0 7px;font-size:10px}
+  .quote-count{min-width:18px;height:18px}
+}
 .site-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(14px);opacity:0;z-index:120;display:flex;align-items:center;gap:14px;max-width:calc(100vw - 28px);background:#12282d;color:#edf2ee;border:1px solid rgba(197,223,183,.28);border-radius:999px;padding:10px 14px 10px 18px;font-size:12px;font-weight:500;box-shadow:0 16px 42px rgba(5,18,22,.28);transition:opacity 200ms ease,transform 220ms cubic-bezier(.23,1,.32,1)}
 .site-toast.is-open{opacity:1;transform:translateX(-50%) translateY(0)}
 .site-toast button{border:0;background:#c5dfb7;color:#14272b;border-radius:999px;padding:6px 12px;font-size:11px;font-weight:800;white-space:nowrap}
