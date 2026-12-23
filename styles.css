@@ -57,6 +57,13 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,te
 .quote-drawer label{display:block;font-size:11px;font-weight:650;color:#384e49;margin-bottom:14px}
 .quote-drawer label input,.quote-drawer label textarea{display:block;width:100%;margin-top:7px}
 .quote-drawer .mini-actions label .qty-input{display:inline-block;width:72px;margin:0 0 0 6px}
+.small-button.direct-wa{grid-column:1 / -1;display:inline-flex;align-items:center;justify-content:center;gap:7px;background:#eef5ee;border-color:#c9dec9;color:#1b4536;font-weight:750;min-height:38px}
+.small-button.direct-wa svg{width:14px;height:14px;flex:none;stroke-width:1.9}
+.small-button.direct-wa i{font-style:normal;font-size:13px;line-height:1}
+.small-button.direct-wa:hover{background:#dfeee0;border-color:#9dc4a1}
+.button.light.quick-wa-btn{margin:-10px 0 22px;background:#eef5ee;border-color:#c3dbc3;color:#184232}
+.button.light.quick-wa-btn:hover:not(:disabled){background:#dfeee0;border-color:#97c29c}
+@media(max-width:620px){.small-button.direct-wa{font-size:10px;gap:5px;padding:7px 6px}}
 .site-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(14px);opacity:0;z-index:120;display:flex;align-items:center;gap:14px;max-width:calc(100vw - 28px);background:#12282d;color:#edf2ee;border:1px solid rgba(197,223,183,.28);border-radius:999px;padding:10px 14px 10px 18px;font-size:12px;font-weight:500;box-shadow:0 16px 42px rgba(5,18,22,.28);transition:opacity 200ms ease,transform 220ms cubic-bezier(.23,1,.32,1)}
 .site-toast.is-open{opacity:1;transform:translateX(-50%) translateY(0)}
 .site-toast button{border:0;background:#c5dfb7;color:#14272b;border-radius:999px;padding:6px 12px;font-size:11px;font-weight:800;white-space:nowrap}
