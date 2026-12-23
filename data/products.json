@@ -53,7 +53,7 @@
     "slug": "ball-bearings",
     "category": "Bearings",
     "categoryKey": "Bearings & Power Transmission",
-    "description": "Ball bearing family for low-friction rotary support across motors, machinery, pumps and general industrial equipment.",
+    "description": "Deep-groove and general ball bearings for motors, pumps, fans and workshop machinery.",
     "selection": [
       "Bearing number / designation",
       "Bore × OD × width (mm)",
@@ -283,7 +283,7 @@
     "slug": "precision-bearings",
     "category": "Bearings",
     "categoryKey": "Bearings & Power Transmission",
-    "description": "High-accuracy bearing family used where runout, rigidity and speed control are critical.",
+    "description": "High-precision spindle and machine-tool bearings where low runout and tight tolerances matter.",
     "selection": [
       "Bearing number / designation",
       "Bore × OD × width (mm)",
@@ -328,7 +328,7 @@
     "slug": "roller-bearings",
     "category": "Bearings",
     "categoryKey": "Bearings & Power Transmission",
-    "description": "Broad roller-bearing family including cylindrical, spherical and tapered configurations for higher load duty.",
+    "description": "Cylindrical, spherical and tapered roller bearings built for heavy radial and combined loads.",
     "selection": [
       "Bearing number / designation",
       "Bore × OD × width (mm)",
@@ -464,7 +464,7 @@
     "slug": "thrust-bearings",
     "category": "Bearings",
     "categoryKey": "Bearings & Power Transmission",
-    "description": "Bearing arrangement intended primarily to carry axial/thrust loads.",
+    "description": "Axial thrust bearings designed to carry shaft loads parallel to the axis of rotation.",
     "selection": [
       "Bearing number / designation",
       "Bore × OD × width (mm)",
@@ -508,14 +508,14 @@
     "number": 12,
     "name": "Conveyor Chains & Sprockets",
     "slug": "conveyor-chains-sprockets",
-    "category": "Bearings",
-    "categoryKey": "Bearings & Power Transmission",
-    "description": "Matched chain-and-sprocket drive components for industrial conveying or power transmission.",
+    "category": "Power Transmission",
+    "categoryKey": "Power Transmission",
+    "description": "Matched conveyor chains and sprockets for industrial handling lines and drive systems.",
     "selection": [
-      "Bearing number / designation",
-      "Bore × OD × width (mm)",
-      "Clearance / seals / material",
-      "Speed & load / application"
+      "Chain pitch / strand count",
+      "Sprocket teeth count & bore (mm)",
+      "Length / load requirement",
+      "Material & application"
     ],
     "aliases": [
       "chain sprocket drive"
@@ -555,7 +555,7 @@
     "slug": "chain-pulley-blocks",
     "category": "Lifting & Rigging",
     "categoryKey": "Lifting & Rigging",
-    "description": "Manual hand-chain hoist used to lift suspended loads vertically through a load chain and hook system.",
+    "description": "Manual hand-chain hoists for vertical lifting across workshops, warehouses and sites.",
     "selection": [
       "WLL / lifting capacity",
       "Required lift height",
@@ -640,7 +640,7 @@
     "slug": "wire-ropes",
     "category": "Lifting & Rigging",
     "categoryKey": "Lifting & Rigging",
-    "description": "Stranded steel wire rope used for lifting, hoisting, cranes, rigging and mechanical pulling applications.",
+    "description": "Stranded steel wire ropes for cranes, hoists, rigging and heavy pulling jobs.",
     "selection": [
       "Rope diameter (mm)",
       "Construction / grade / core",
@@ -682,7 +682,7 @@
     "slug": "polyester-slings",
     "category": "Lifting & Rigging",
     "categoryKey": "Lifting & Rigging",
-    "description": "Synthetic polyester lifting sling for controlled handling of loads with reduced surface marking compared with chain or wire rope.",
+    "description": "Flat and round polyester webbing slings that lift loads without marking finished surfaces.",
     "selection": [
       "Sling length / width / form",
       "Working load limit (WLL)",
@@ -724,7 +724,7 @@
     "slug": "shackles-rigging-accessories",
     "category": "Lifting & Rigging",
     "categoryKey": "Lifting & Rigging",
-    "description": "Rigging connector family including bow/D shackles and associated lifting hardware.",
+    "description": "Bow and D shackles, hooks and rigging hardware for lifting and load securing.",
     "selection": [
       "Bow or D / pin type",
       "Required WLL",
@@ -767,7 +767,7 @@
     "slug": "lifting-clamps-hooks",
     "category": "Lifting & Rigging",
     "categoryKey": "Lifting & Rigging",
-    "description": "Clamp and hook products used to grip, attach and lift plates, sections or suspended loads.",
+    "description": "Plate lifting clamps and forged hooks for gripping, turning and suspending steel loads.",
     "selection": [
       "Rated lifting / pulling capacity",
       "Lift height / rope or chain length",
@@ -809,7 +809,7 @@
     "slug": "winches-trolleys",
     "category": "Lifting & Rigging",
     "categoryKey": "Lifting & Rigging",
-    "description": "Beam-travelling trolley and winch/hoist movement products for horizontal load travel and controlled lifting.",
+    "description": "Beam trolleys and manual/geared winches for lifting and horizontal load travel.",
     "selection": [
       "Rated lifting / pulling capacity",
       "Lift height / rope or chain length",
@@ -851,7 +851,7 @@
     "slug": "industrial-chains",
     "category": "Power Transmission",
     "categoryKey": "Power Transmission",
-    "description": "Industrial roller/drive chain family used to transmit motion or convey loads through matched sprockets.",
+    "description": "Roller and drive chains for industrial power transmission and conveying.",
     "selection": [
       "Pitch / profile / type",
       "Bore or shaft diameter",
@@ -896,7 +896,7 @@
     "slug": "sprockets",
     "category": "Power Transmission",
     "categoryKey": "Power Transmission",
-    "description": "Toothed wheel designed to mesh with roller or conveyor chain; pitch, teeth count, bore and hub style must match the drive.",
+    "description": "Steel sprockets matched by pitch, tooth count, bore and hub style to your chain drive.",
     "selection": [
       "Pitch / profile / type",
       "Bore or shaft diameter",
@@ -941,7 +941,7 @@
     "slug": "v-belts-belts",
     "category": "Power Transmission",
     "categoryKey": "Power Transmission",
-    "description": "V-belt and general belt products for friction-based power transmission between pulleys.",
+    "description": "Classical, wedge and narrow V-belts for pulley-driven industrial machines.",
     "selection": [
       "Classic/wedge V-belt profile",
       "Belt section & effective length",
@@ -988,7 +988,7 @@
     "slug": "timing-belts-pulleys",
     "category": "Power Transmission",
     "categoryKey": "Power Transmission",
-    "description": "Synchronous toothed belt and pulley system used where positive, slip-free timing is required.",
+    "description": "Toothed timing belts and pulleys for slip-free synchronous drives.",
     "selection": [
       "Tooth pitch and belt profile",
       "Belt width & length",
@@ -1127,7 +1127,7 @@
     "slug": "bearings-units",
     "category": "Power Transmission",
     "categoryKey": "Power Transmission",
-    "description": "Mounted bearing and housing family used for supported rotating shafts.",
+    "description": "Complete mounted bearing units and pillow-block housings ready to bolt onto frames.",
     "selection": [
       "Pitch / profile / type",
       "Bore or shaft diameter",
@@ -1173,7 +1173,7 @@
     "slug": "shafts-bushes",
     "category": "Power Transmission",
     "categoryKey": "Power Transmission",
-    "description": "Shafts, sleeves and bushings used to support, locate or provide a wear surface for rotating/sliding components.",
+    "description": "Precision shafts, sleeves and bushes for rotating and sliding machine assemblies.",
     "selection": [
       "Pitch / profile / type",
       "Bore or shaft diameter",
@@ -1304,7 +1304,7 @@
     "slug": "conveyor-rollers",
     "category": "Material Handling",
     "categoryKey": "Material Handling",
-    "description": "Free-spinning or driven rollers used to support and move goods on conveyor systems.",
+    "description": "Gravity and driven conveyor rollers for packing lines, warehouses and bulk handling.",
     "selection": [
       "Load requirement / capacity",
       "Equipment dimensions",
@@ -1514,7 +1514,7 @@
     "slug": "bearings",
     "category": "Industrial Supplies",
     "categoryKey": "Industrial Supplies",
-    "description": "General bearing sourcing category covering ball, roller, thrust and mounted configurations.",
+    "description": "General supply of ball, roller, thrust and mounted bearings across standard industrial sizes.",
     "selection": [
       "Exact item / model",
       "Dimensions / material",
@@ -1556,7 +1556,7 @@
     "slug": "couplings",
     "category": "Industrial Supplies",
     "categoryKey": "Industrial Supplies",
-    "description": "General coupling sourcing category covering rigid, flexible, gear, jaw/claw and hose/pipe couplings.",
+    "description": "Shaft, rigid, flexible, jaw/claw and hose couplings across industrial and utility sizes.",
     "selection": [
       "Exact item / model",
       "Dimensions / material",
@@ -1597,7 +1597,7 @@
     "slug": "pulleys",
     "category": "Industrial Supplies",
     "categoryKey": "Industrial Supplies",
-    "description": "Pulley family for V-belts, timing belts and related mechanical drive systems.",
+    "description": "V-belt, taper-lock and timing pulleys for industrial drive setups.",
     "selection": [
       "Exact item / model",
       "Dimensions / material",
@@ -1639,7 +1639,7 @@
     "slug": "industrial-hardware",
     "category": "Industrial Supplies",
     "categoryKey": "Industrial Supplies",
-    "description": "General industrial fasteners, anchors, pins, clips and hardware used for machine assembly and maintenance.",
+    "description": "Industrial fasteners, bolts, nuts, anchors, washers and maintenance hardware.",
     "selection": [
       "Exact item / model",
       "Dimensions / material",
@@ -1682,7 +1682,7 @@
     "slug": "maintenance-products",
     "category": "Industrial Supplies",
     "categoryKey": "Industrial Supplies",
-    "description": "Maintenance chemicals, lubricants, penetrants and related service products for industrial equipment.",
+    "description": "Industrial lubricants, degreasers, penetrants and routine maintenance consumables.",
     "selection": [
       "Exact item / model",
       "Dimensions / material",
@@ -1724,7 +1724,7 @@
     "slug": "workshop-supplies",
     "category": "Industrial Supplies",
     "categoryKey": "Industrial Supplies",
-    "description": "Workshop benches, storage, hand-tool support and maintenance-station supplies.",
+    "description": "Workshop benches, storage bins and day-to-day maintenance supplies.",
     "selection": [
       "Exact item / model",
       "Dimensions / material",
@@ -1766,7 +1766,7 @@
     "slug": "brass-fittings",
     "category": "Fittings & Couplings",
     "categoryKey": "Fittings & Couplings",
-    "description": "Brass connector and adapter family used in pneumatic, hydraulic, water and general fluid systems.",
+    "description": "Brass connectors, tees, elbows and adapters for air, water and fluid lines.",
     "selection": [
       "Connection type / standard",
       "Size / thread / tube OD",
@@ -1811,7 +1811,7 @@
     "slug": "cam-lock-couplings",
     "category": "Fittings & Couplings",
     "categoryKey": "Fittings & Couplings",
-    "description": "Cam-and-groove quick coupling for rapid hose/pipe connection without threaded make-up at every use.",
+    "description": "Quick-connect cam-and-groove couplings for rapid hose and pipe hookups.",
     "selection": [
       "Connection type / standard",
       "Size / thread / tube OD",
@@ -1857,7 +1857,7 @@
     "slug": "claw-couplings",
     "category": "Fittings & Couplings",
     "categoryKey": "Fittings & Couplings",
-    "description": "Claw-style coupling used for fast connection in compressed-air and utility hose systems.",
+    "description": "Quarter-turn claw couplings for compressed-air and construction utility hoses.",
     "selection": [
       "Connection type / standard",
       "Size / thread / tube OD",
@@ -1949,7 +1949,7 @@
     "slug": "bauer-coupling-sets",
     "category": "Fittings & Couplings",
     "categoryKey": "Fittings & Couplings",
-    "description": "Lever-lock Bauer-style coupling set for large-bore hose and pipe applications such as water, slurry and dewatering.",
+    "description": "Lever-lock Bauer couplings for large-bore water, slurry and dewatering lines.",
     "selection": [
       "Bauer coupling type (male/female/ring)",
       "Hose / flange / thread size",
@@ -2040,7 +2040,7 @@
     "slug": "pu-tube-fittings",
     "category": "Fittings & Couplings",
     "categoryKey": "Fittings & Couplings",
-    "description": "Polyurethane tubing supplied with compatible push-in pneumatic fittings and connectors.",
+    "description": "Polyurethane air tubing supplied with matching push-in pneumatic fittings.",
     "selection": [
       "Connection type / standard",
       "Size / thread / tube OD",
@@ -2085,7 +2085,7 @@
     "slug": "hose-reels",
     "category": "Fittings & Couplings",
     "categoryKey": "Fittings & Couplings",
-    "description": "Manual or spring-rewind reel used to store and manage flexible hose in workshops and service areas.",
+    "description": "Manual and spring-rewind reels for keeping workshop air and water hoses organized.",
     "selection": [
       "Connection type / standard",
       "Size / thread / tube OD",
@@ -2176,7 +2176,7 @@
     "slug": "fire-hydrant-valves",
     "category": "Fittings & Couplings",
     "categoryKey": "Fittings & Couplings",
-    "description": "Hydrant outlet valve used to control and connect pressurized fire-water supply to hose systems.",
+    "description": "Oblique and landing hydrant valves for pressurized fire-water lines.",
     "selection": [
       "Valve size / outlet thread",
       "Type / inlet/outlet standard",
@@ -2221,7 +2221,7 @@
     "slug": "agriculture-canvas-hose",
     "category": "Hoses & Tubes",
     "categoryKey": "Hoses & Tubes",
-    "description": "Lay-flat canvas/textile hose for agriculture, water discharge and irrigation duties.",
+    "description": "Lay-flat canvas hoses for agricultural irrigation and water discharge.",
     "selection": [
       "Hose ID / OD",
       "Length & quantity",
@@ -2262,7 +2262,7 @@
     "slug": "aluminium-chimney-hose",
     "category": "Hoses & Tubes",
     "categoryKey": "Hoses & Tubes",
-    "description": "Flexible metallic chimney/flue hose used for venting and exhaust routing in appropriate temperature conditions.",
+    "description": "Flexible metallic chimney and flue ducting for venting and exhaust lines.",
     "selection": [
       "Hose ID / OD",
       "Length & quantity",
@@ -2304,7 +2304,7 @@
     "slug": "aluminium-flexible-hose",
     "category": "Hoses & Tubes",
     "categoryKey": "Hoses & Tubes",
-    "description": "Corrugated aluminium flexible hose for ventilation, exhaust and ducting applications.",
+    "description": "Corrugated aluminium ducting for HVAC, ventilation and fume extraction.",
     "selection": [
       "Hose ID / OD",
       "Length & quantity",
@@ -2345,7 +2345,7 @@
     "slug": "pu-hose",
     "category": "Hoses & Tubes",
     "categoryKey": "Hoses & Tubes",
-    "description": "Polyurethane hose/tube known for flexibility, abrasion resistance and pneumatic/industrial utility use.",
+    "description": "Flexible, abrasion-resistant PU hose for pneumatic tools and industrial air lines.",
     "selection": [
       "Hose ID / OD",
       "Length & quantity",
@@ -2383,11 +2383,11 @@
   {
     "id": "MNE-55",
     "number": 55,
-    "name": "Silicon High Temperature Hose",
-    "slug": "silicon-high-temperature-hose",
+    "name": "Silicone High Temperature Hose",
+    "slug": "silicone-high-temperature-hose",
     "category": "Hoses & Tubes",
     "categoryKey": "Hoses & Tubes",
-    "description": "Silicone-coated high-temperature flexible hose for hot-air, fumes and ventilation/extraction duty.",
+    "description": "Silicone-coated flexible hose built for hot air, exhaust fumes and high-heat ducting.",
     "selection": [
       "Silicone grade / hose construction",
       "Temperature & media",
@@ -2396,7 +2396,9 @@
     ],
     "aliases": [
       "silicone high temperature hose",
-      "hot air duct"
+      "hot air duct",
+      "silicon hose",
+      "silicone hose"
     ],
     "images": [
       "assets/photos/55-silicon-high-temperature-hose-01.webp",
@@ -2427,7 +2429,7 @@
     "slug": "pvc-thunder-hose",
     "category": "Hoses & Tubes",
     "categoryKey": "Hoses & Tubes",
-    "description": "Transparent PVC hose reinforced with a steel spring helix for suction/delivery applications.",
+    "description": "Clear steel-wire-reinforced PVC hose for water suction and delivery.",
     "selection": [
       "Internal diameter",
       "Wire helix and wall type",
@@ -2467,7 +2469,7 @@
     "slug": "pvc-duct-hose",
     "category": "Hoses & Tubes",
     "categoryKey": "Hoses & Tubes",
-    "description": "Flexible PVC duct hose with spiral reinforcement for air, dust, light material and ventilation transfer.",
+    "description": "Spiral-reinforced flexible PVC duct hose for air, dust and light material extraction.",
     "selection": [
       "Hose ID / OD",
       "Length & quantity",
@@ -2506,7 +2508,7 @@
     "slug": "pvc-blue-flat-hose",
     "category": "Hoses & Tubes",
     "categoryKey": "Hoses & Tubes",
-    "description": "Blue PVC lay-flat hose designed to flatten when empty and carry water/discharge media under pressure.",
+    "description": "Blue lay-flat PVC hose for easy storage and high-volume water discharge.",
     "selection": [
       "Hose ID / OD",
       "Length & quantity",
@@ -2624,7 +2626,7 @@
     "slug": "pvc-green-suction-hose",
     "category": "Hoses & Tubes",
     "categoryKey": "Hoses & Tubes",
-    "description": "Green spiral-reinforced PVC suction hose for water, agriculture and industrial suction/delivery applications.",
+    "description": "Green spiral-reinforced PVC suction hose for agricultural pumps and water transfer.",
     "selection": [
       "Hose ID / OD",
       "Length & quantity",
@@ -2657,7 +2659,7 @@
     "slug": "pvc-hd-grey-suction-hose",
     "category": "Hoses & Tubes",
     "categoryKey": "Hoses & Tubes",
-    "description": "Heavy-duty grey PVC suction hose with spiral reinforcement for water and compatible industrial media.",
+    "description": "Heavy-duty grey spiral-reinforced PVC hose for suction and industrial drainage.",
     "selection": [
       "Hose ID / OD",
       "Length & quantity",
@@ -2694,7 +2696,7 @@
     "slug": "pvc-vinyl-hose",
     "category": "Hoses & Tubes",
     "categoryKey": "Hoses & Tubes",
-    "description": "Clear flexible PVC/vinyl tube for low-pressure fluid, drainage or general transfer applications.",
+    "description": "Clear flexible PVC/vinyl tubing for low-pressure water, air and fluid transfer.",
     "selection": [
       "Hose ID / OD",
       "Length & quantity",
@@ -2731,7 +2733,7 @@
     "slug": "rubber-hydraulic-hose",
     "category": "Hoses & Tubes",
     "categoryKey": "Hoses & Tubes",
-    "description": "Rubber hydraulic hose reinforced for high-pressure hydraulic fluid transfer; hose standard and pressure class must be specified.",
+    "description": "High-pressure braided and spiral rubber hydraulic hose — share SAE/EN spec and pressure rating.",
     "selection": [
       "Required standard (e.g., SAE/EN)",
       "Hose ID / pressure rating",
@@ -2764,7 +2766,7 @@
     "slug": "rubber-pt-hose",
     "category": "Hoses & Tubes",
     "categoryKey": "Hoses & Tubes",
-    "description": "Rubber pressure/utility hose family; confirm exact media, pressure, reinforcement and temperature requirements.",
+    "description": "Rubber pressure and utility hose. Share working pressure, media and ID when quoting.",
     "selection": [
       "Exact PT designation / manufacturer",
       "Hose material / construction",
@@ -2797,7 +2799,7 @@
     "slug": "pvc-welding-hose",
     "category": "Hoses & Tubes",
     "categoryKey": "Hoses & Tubes",
-    "description": "Twin-line or colour-coded PVC welding hose used for oxygen/fuel-gas delivery in welding and cutting systems.",
+    "description": "Twin-line colour-coded PVC welding hose for oxygen and fuel-gas cutting sets.",
     "selection": [
       "Gas type / colour coding",
       "Hose ID & length",
@@ -2869,7 +2871,7 @@
     "slug": "rubber-carbon-free-hose",
     "category": "Hoses & Tubes",
     "categoryKey": "Hoses & Tubes",
-    "description": "Carbon-free rubber hose intended for electrical/industrial applications where conductive carbon contamination is undesirable.",
+    "description": "Non-conductive carbon-free rubber hose for electrical furnace and insulation cooling lines.",
     "selection": [
       "Insulation/anti-static requirement",
       "Hose construction / grade",
@@ -2902,7 +2904,7 @@
     "slug": "ldpe-chemical-dosing-tube",
     "category": "Hoses & Tubes",
     "categoryKey": "Hoses & Tubes",
-    "description": "Small-bore LDPE tube used for chemical dosing and low-pressure fluid metering systems.",
+    "description": "Small-bore LDPE tubing for chemical dosing pumps and metering lines.",
     "selection": [
       "Hose ID / OD",
       "Length & quantity",
@@ -2939,7 +2941,7 @@
     "slug": "pe-backer-rod",
     "category": "Supporting Products",
     "categoryKey": "Supporting Products",
-    "description": "Closed-cell polyethylene backer rod used as joint filler and sealant backing in construction joints.",
+    "description": "Closed-cell PE foam backer rod for expansion joints and sealant backing.",
     "selection": [
       "Rod diameter / roll length",
       "Closed-cell grade",
@@ -2976,7 +2978,7 @@
     "slug": "pvc-water-stopper",
     "category": "Supporting Products",
     "categoryKey": "Supporting Products",
-    "description": "Extruded PVC waterstop profile embedded in concrete joints to limit water migration through the joint.",
+    "description": "Extruded PVC waterstop profiles cast into concrete joints to block water seepage.",
     "selection": [
       "Waterstop profile / width",
       "Concrete joint type",
@@ -3010,7 +3012,7 @@
     "slug": "pvc-hose-fittings",
     "category": "Supporting Products",
     "categoryKey": "Supporting Products",
-    "description": "PVC hose fittings used to join, terminate or adapt compatible PVC hose systems.",
+    "description": "Adapters, joiners and barbed fittings made for PVC suction and braided hoses.",
     "selection": [
       "Exact type / size",
       "Material / grade",
@@ -3044,7 +3046,7 @@
     "slug": "ss-m6-bolt-nut-clamp",
     "category": "Supporting Products",
     "categoryKey": "Supporting Products",
-    "description": "Heavy-duty stainless-steel two-bolt/M6 style clamp for securing hose to fittings.",
+    "description": "Heavy-duty stainless-steel M6 bolt clamps for high-grip hose connections.",
     "selection": [
       "Bolt specification M6",
       "Hose OD / clamp adjustment range",
@@ -3078,7 +3080,7 @@
     "slug": "ss-hose-clips",
     "category": "Supporting Products",
     "categoryKey": "Supporting Products",
-    "description": "Stainless-steel worm-drive hose clips for securing flexible hose around barbed or smooth fittings.",
+    "description": "Stainless-steel worm-drive hose clips for barbed and smooth hose fittings.",
     "selection": [
       "Clamp adjustment range",
       "Band width / worm drive type",
