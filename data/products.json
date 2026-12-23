@@ -2636,12 +2636,16 @@
     "aliases": [
       "green spiral pvc suction"
     ],
-    "images": [],
-    "sourceImages": [],
-    "mediaStatus": "PENDING_SUPPLIER_PHOTO",
-    "mediaSource": "No exact locally supplied photograph",
-    "visualConfidence": "UNKNOWN",
-    "mediaNote": "The image ZIP ends before this product; its distinct green suction-hose photo is not supplied.",
+    "images": [
+      "assets/photos/61-pvc-green-suction-hose-01.webp"
+    ],
+    "sourceImages": [
+      "assets/generated/61-pvc-green-suction-hose-01.jpg"
+    ],
+    "mediaStatus": "AI_STUDIO_GENERATED",
+    "mediaSource": "Studio-matched AI illustrative visual (Nano Banana)",
+    "visualConfidence": "ILLUSTRATIVE_STUDIO_RENDER",
+    "mediaNote": "Illustrative studio product visual; exact brand, size and finish confirmed on enquiry.",
     "visualReview": null,
     "references": [
       {
@@ -2743,12 +2747,16 @@
     "aliases": [
       "hydraulic rubber hose"
     ],
-    "images": [],
-    "sourceImages": [],
-    "mediaStatus": "PENDING_SUPPLIER_PHOTO",
-    "mediaSource": "No exact locally supplied photograph",
-    "visualConfidence": "UNKNOWN",
-    "mediaNote": "No product photo in the ZIP or matching PDF page.",
+    "images": [
+      "assets/photos/64-rubber-hydraulic-hose-01.webp"
+    ],
+    "sourceImages": [
+      "assets/generated/64-rubber-hydraulic-hose-01.jpg"
+    ],
+    "mediaStatus": "AI_STUDIO_GENERATED",
+    "mediaSource": "Studio-matched AI illustrative visual (Nano Banana)",
+    "visualConfidence": "ILLUSTRATIVE_STUDIO_RENDER",
+    "mediaNote": "Illustrative studio product visual; exact brand, size and finish confirmed on enquiry.",
     "visualReview": null,
     "references": [
       {
@@ -2776,12 +2784,16 @@
     "aliases": [
       "rubber pressure tube"
     ],
-    "images": [],
-    "sourceImages": [],
-    "mediaStatus": "PENDING_SUPPLIER_PHOTO",
-    "mediaSource": "No exact locally supplied photograph",
-    "visualConfidence": "UNKNOWN",
-    "mediaNote": "PDF image looks like a blue plastic coiled hose; rubber PT identity is not visually established.",
+    "images": [
+      "assets/photos/65-rubber-pt-hose-01.webp"
+    ],
+    "sourceImages": [
+      "assets/generated/65-rubber-pt-hose-01.jpg"
+    ],
+    "mediaStatus": "AI_STUDIO_GENERATED",
+    "mediaSource": "Studio-matched AI illustrative visual (Nano Banana)",
+    "visualConfidence": "ILLUSTRATIVE_STUDIO_RENDER",
+    "mediaNote": "Illustrative studio product visual; exact brand, size and finish confirmed on enquiry.",
     "visualReview": null,
     "references": [
       {
@@ -2848,12 +2860,16 @@
       "pvc agricultural spray hose",
       "yellow spray hose"
     ],
-    "images": [],
-    "sourceImages": [],
-    "mediaStatus": "PENDING_SUPPLIER_PHOTO",
-    "mediaSource": "No exact locally supplied photograph",
-    "visualConfidence": "UNKNOWN",
-    "mediaNote": "No product photo in the ZIP or matching PDF page.",
+    "images": [
+      "assets/photos/67-pvc-yellow-spray-hose-01.webp"
+    ],
+    "sourceImages": [
+      "assets/generated/67-pvc-yellow-spray-hose-01.jpg"
+    ],
+    "mediaStatus": "AI_STUDIO_GENERATED",
+    "mediaSource": "Studio-matched AI illustrative visual (Nano Banana)",
+    "visualConfidence": "ILLUSTRATIVE_STUDIO_RENDER",
+    "mediaNote": "Illustrative studio product visual; exact brand, size and finish confirmed on enquiry.",
     "visualReview": null,
     "references": [
       {
@@ -2881,12 +2897,16 @@
     "aliases": [
       "carbon free rubber hose"
     ],
-    "images": [],
-    "sourceImages": [],
-    "mediaStatus": "PENDING_SUPPLIER_PHOTO",
-    "mediaSource": "No exact locally supplied photograph",
-    "visualConfidence": "UNKNOWN",
-    "mediaNote": "PDF page is an illustrative cutaway, not a verified photograph of the supplied product.",
+    "images": [
+      "assets/photos/68-rubber-carbon-free-hose-01.webp"
+    ],
+    "sourceImages": [
+      "assets/generated/68-rubber-carbon-free-hose-01.jpg"
+    ],
+    "mediaStatus": "AI_STUDIO_GENERATED",
+    "mediaSource": "Studio-matched AI illustrative visual (Nano Banana)",
+    "visualConfidence": "ILLUSTRATIVE_STUDIO_RENDER",
+    "mediaNote": "Illustrative studio product visual; exact brand, size and finish confirmed on enquiry.",
     "visualReview": null,
     "references": [
       {
@@ -2989,12 +3009,16 @@
       "pvc waterstop",
       "construction water bar"
     ],
-    "images": [],
-    "sourceImages": [],
-    "mediaStatus": "PENDING_SUPPLIER_PHOTO",
-    "mediaSource": "No exact locally supplied photograph",
-    "visualConfidence": "UNKNOWN",
-    "mediaNote": "PDF page shows an infrastructure scene rather than a clearly identifiable PVC waterstop profile.",
+    "images": [
+      "assets/photos/71-pvc-water-stopper-01.webp"
+    ],
+    "sourceImages": [
+      "assets/generated/71-pvc-water-stopper-01.jpg"
+    ],
+    "mediaStatus": "AI_STUDIO_GENERATED",
+    "mediaSource": "Studio-matched AI illustrative visual (Nano Banana)",
+    "visualConfidence": "ILLUSTRATIVE_STUDIO_RENDER",
+    "mediaNote": "Illustrative studio product visual; exact brand, size and finish confirmed on enquiry.",
     "visualReview": null,
     "references": [
       {
@@ -3023,12 +3047,16 @@
       "pvc hose tail",
       "pvc fitting"
     ],
-    "images": [],
-    "sourceImages": [],
-    "mediaStatus": "PENDING_SUPPLIER_PHOTO",
-    "mediaSource": "No exact locally supplied photograph",
-    "visualConfidence": "UNKNOWN",
-    "mediaNote": "PDF image includes another vendor’s watermark; not suitable as a public product photo.",
+    "images": [
+      "assets/photos/72-pvc-hose-fittings-01.webp"
+    ],
+    "sourceImages": [
+      "assets/generated/72-pvc-hose-fittings-01.jpg"
+    ],
+    "mediaStatus": "AI_STUDIO_GENERATED",
+    "mediaSource": "Studio-matched AI illustrative visual (Nano Banana)",
+    "visualConfidence": "ILLUSTRATIVE_STUDIO_RENDER",
+    "mediaNote": "Illustrative studio product visual; exact brand, size and finish confirmed on enquiry.",
     "visualReview": null,
     "references": [
       {
@@ -3057,12 +3085,16 @@
       "m6 stainless steel bolt clamp",
       "two bolt hose clamp"
     ],
-    "images": [],
-    "sourceImages": [],
-    "mediaStatus": "PENDING_SUPPLIER_PHOTO",
-    "mediaSource": "No exact locally supplied photograph",
-    "visualConfidence": "UNKNOWN",
-    "mediaNote": "No product photo in the ZIP or matching PDF page.",
+    "images": [
+      "assets/photos/73-ss-m6-bolt-nut-clamp-01.webp"
+    ],
+    "sourceImages": [
+      "assets/generated/73-ss-m6-bolt-nut-clamp-01.jpg"
+    ],
+    "mediaStatus": "AI_STUDIO_GENERATED",
+    "mediaSource": "Studio-matched AI illustrative visual (Nano Banana)",
+    "visualConfidence": "ILLUSTRATIVE_STUDIO_RENDER",
+    "mediaNote": "Illustrative studio product visual; exact brand, size and finish confirmed on enquiry.",
     "visualReview": null,
     "references": [
       {
