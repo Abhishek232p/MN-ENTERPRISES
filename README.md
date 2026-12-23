@@ -1,6 +1,6 @@
 # MN Enterprises — Verified Product-Media Website (Preview)
 
-**Business:** MN Enterprises | Vasai–Virar, Maharashtra | WhatsApp: +91 74481 06295.
+**Business:** MN Enterprises | Owner: Abhishek Jaiswal | Vasai–Virar, Maharashtra | WhatsApp: +91 74481 06295.
 
 ## Live Site
 
