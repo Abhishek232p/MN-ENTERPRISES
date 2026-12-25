@@ -1,5 +1,5 @@
 /* MN Enterprises — Footer Signature: "THE JAISWAL LEGACY"
- * Minimal Luxury Editorial Serif + Restrained GPU Particle Morphing.
+ * Minimal Luxury Apple Display Sans + Restrained GPU Particle Morphing.
  * Combines a razor-sharp brushed-platinum solid glyph layer (with exact per-letter
  * sequential reveal & fluid cursor dissolution wake) with fine, understated
  * champagne-silver, platinum, warm-gold, and translucent-pearl particles.
@@ -48,11 +48,12 @@
   function randRange(a, b) { return a + (b - a) * rand(); }
   function clamp(v, lo, hi) { return v < lo ? lo : v > hi ? hi : v; }
 
-  // Wait briefly for local Bodoni Moda 500 woff2 before rasterizing glyph geometry.
+  // Wait briefly for local Inter 500 woff2 (Apple SF Pro fallback on non-Apple OS)
+  // before rasterizing the magnetic particle typography.
   function waitForFont() {
     if (!document.fonts || !document.fonts.load) return Promise.resolve();
     const timeout = new Promise((res) => setTimeout(res, 1200));
-    const loader = document.fonts.load('500 96px "Bodoni Moda"').catch(() => {});
+    const loader = document.fonts.load('500 96px "Inter"').catch(() => {});
     return Promise.race([loader, timeout]);
   }
 
@@ -75,15 +76,15 @@
     tmpC.height = ch;
     const tmpCtx = tmpC.getContext('2d', { willReadFrequently: true });
 
-    const fontFamily = '"Bodoni Moda", "Bodoni MT", "Didot", "Baskerville", "Georgia", serif';
+    const fontFamily = '-apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", system-ui, "Segoe UI", "Helvetica Neue", Arial, sans-serif';
     const fontWeight = '500';
 
     const lines = useTwoLines
       ? [
           { text: 'THE JAISWAL', track: 0.145, scale: 1.0 },
-          { text: 'LEGACY', track: 0.25, scale: 1.04 },
+          { text: 'LEGACY', track: 0.24, scale: 1.04 },
         ]
-      : [{ text: 'THE JAISWAL LEGACY', track: 0.175, scale: 1.0 }];
+      : [{ text: 'THE JAISWAL LEGACY', track: 0.19, scale: 1.0 }];
 
     const maxLineW = cw * (useTwoLines ? 0.88 : 0.89);
 
@@ -101,7 +102,7 @@
       return { total, glyphs, letterSpace };
     }
 
-    let baseSize = useTwoLines ? 112 : 128;
+    let baseSize = useTwoLines ? 104 : 118;
     let m0 = measureTracked(lines[0].text, baseSize, lines[0].track);
     if (m0.total > maxLineW) {
       baseSize = Math.floor(baseSize * (maxLineW / m0.total));
@@ -232,7 +233,7 @@
             if (dist[idx] < bevelMax * 0.42) edgePool.push((y << 12) | x);
             else interiorPool.push((y << 12) | x);
           } else if (dist[idx] > 0.3 && dist[idx] < 1.8) {
-            // Preserve crisp Bodoni Moda hairline serifs & strokes
+            // Preserve crisp Apple Display / Inter glyph edges & strokes
             edgePool.push((y << 12) | x);
           }
         }
