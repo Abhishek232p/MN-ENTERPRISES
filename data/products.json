@@ -373,7 +373,7 @@
     "slug": "spherical-bearings",
     "category": "Bearings",
     "categoryKey": "Bearings & Power Transmission",
-    "description": "Self-aligning double-row roller bearing designed to accommodate heavy loads and shaft/housing misalignment.",
+    "description": "Self-aligning double-row roller bearing for heavy loads and shaft/housing misalignment.",
     "selection": [
       "Bearing number / designation",
       "Bore × OD × width (mm)",
@@ -464,7 +464,7 @@
     "slug": "thrust-bearings",
     "category": "Bearings",
     "categoryKey": "Bearings & Power Transmission",
-    "description": "Axial thrust bearings designed to carry shaft loads parallel to the axis of rotation.",
+    "description": "Axial thrust bearings for shaft loads parallel to the axis of rotation.",
     "selection": [
       "Bearing number / designation",
       "Bore × OD × width (mm)",
